@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>경일자동차운전학원 | 장롱면허 탈출 · 집 앞으로 찾아가는 도로연수</title>
+<meta name="description" content="장롱면허 탈출! 집 앞으로 찾아가는 도로연수. 경찰청 지정 제21007호 경일자동차운전학원. 경력 20년 이상 전문강사가 제주시내·서귀포시내 전지역으로 찾아갑니다. 장내기능·도로주행 시간제 연습 가능. 064-799-7780">
+<meta name="theme-color" content="#FFC300">
+<meta property="og:type" content="website">
+<meta property="og:title" content="경일자동차운전학원 | 집 앞으로 찾아가는 도로연수">
+<meta property="og:description" content="장롱면허 탈출! 경력 20년 이상 전문강사가 계신 곳으로 찾아갑니다. 장내기능·도로주행 시간제 연습도 가능합니다.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="경일자동차운전학원">
+<!-- TODO: 실제 도메인 / 대표 이미지(og.jpg)로 교체 -->
+<meta property="og:url" content="https://example.com/">
+<meta property="og:image" content="https://example.com/og.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   TOKENS
+   ============================================================ */
+:root{
+  --bg:#FFFFFF;
+  --bg-soft:#FAFAF7;
+  --ink:#1A1A1A;
+  --ink-2:#5A5A5A;
+  --ink-3:#8A8A8A;
+  --line:#EAEAE4;
+  --brand:#FFC300;
+  --brand-deep:#E5A800;
+  --brand-tint:#FFF8E1;
+  --card:#FFFFFF;
+  --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 28px rgba(0,0,0,.05);
+  --radius:16px;
+  --radius-sm:12px;
+  --maxw:1120px;
+  --pad:24px;
+  --sect:120px;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --spring:cubic-bezier(.18,1.85,.4,1);
+  --header-h:68px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F0F0F;
+    --bg-soft:#151513;
+    --ink:#F5F5F5;
+    --ink-2:#B4B4B0;
+    --ink-3:#8A8A86;
+    --line:#2A2A28;
+    --card:#171716;
+    --brand-tint:#241E08;
+    --shadow:0 1px 2px rgba(0,0,0,.5), 0 8px 28px rgba(0,0,0,.4);
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:calc(var(--header-h) + 16px)}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink-2);
+  font-family:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;
+  font-size:17px;
+  line-height:1.7;
+  letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+
+h1,h2,h3,h4{color:var(--ink);margin:0;font-weight:700;letter-spacing:-.03em;line-height:1.15}
+.t-hero{font-size:clamp(32px,4.7vw,58px);line-height:1.1}
+.t-sect{font-size:clamp(30px,3.6vw,46px);line-height:1.12}
+.t-sub{font-size:clamp(21px,2.2vw,26px);line-height:1.25}
+.t-card{font-size:19px;line-height:1.35}
+p{margin:0}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink-2)}
+.small{font-size:14px;line-height:1.6;color:var(--ink-3)}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+section[id]{padding-block:var(--sect)}
+section.soft{background:var(--bg-soft)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--brand-deep);text-transform:uppercase;margin-bottom:14px}
+.sect-head{max-width:680px;margin-bottom:56px}
+.sect-head .lead{margin-top:16px}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  height:48px;padding:0 22px;border-radius:999px;border:1px solid transparent;
+  font-size:15px;font-weight:700;letter-spacing:-.01em;cursor:pointer;white-space:nowrap;
+  transition:transform .25s var(--ease), background-color .25s var(--ease), border-color .25s var(--ease);
+  background:transparent;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:var(--brand);color:#1A1A1A}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink-3)}
+.btn-sm{height:40px;padding:0 16px;font-size:14px}
+.btn-full{width:100%}
+:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px;border-radius:6px}
+
+.pill{
+  display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;
+  border:1px solid var(--line);font-size:13px;font-weight:500;color:var(--ink-2);background:var(--card);
+}
+.pill .dot{width:5px;height:5px;border-radius:50%;background:var(--brand);flex:none}
+
+.rv{
+  opacity:0;transform:translateY(34px);
+  transition:opacity .5s ease-out, transform 1.05s var(--spring);
+  transition-delay:var(--d,0ms);will-change:opacity,transform;
+}
+.rv.in{opacity:1;transform:none}
+/* 카드가 여러 개인 블록은 하나씩 스르륵 이어서 */
+.rv.in .card,.rv.in .step,.rv.in .pcard,.rv.in .gitem,.rv.in .area{
+  animation:rise 1s var(--spring) both;
+}
+.rv.in .card:nth-child(2),.rv.in .step:nth-child(2),.rv.in .pcard:nth-child(2),.rv.in .gitem:nth-child(2){animation-delay:.09s}
+.rv.in .card:nth-child(3),.rv.in .step:nth-child(3),.rv.in .pcard:nth-child(3),.rv.in .gitem:nth-child(3){animation-delay:.18s}
+.rv.in .card:nth-child(4),.rv.in .pcard:nth-child(4),.rv.in .gitem:nth-child(4){animation-delay:.27s}
+.rv.in .gitem:nth-child(5){animation-delay:.34s}
+.rv.in .gitem:nth-child(6){animation-delay:.41s}
+.rv.in .gitem:nth-child(7){animation-delay:.48s}
+.rv.in .gitem:nth-child(8){animation-delay:.55s}
+.rv.in .gitem:nth-child(9){animation-delay:.62s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}60%{opacity:1}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .rv.in .card,.rv.in .step,.rv.in .pcard,.rv.in .gitem,.rv.in .area{animation:none}
+}
+
+/* ============================================================
+   PHOTO SLOT
+   ============================================================ */
+.ph{position:relative;overflow:hidden;background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);display:block}
+.ph::after{
+  content:attr(data-ph);position:absolute;inset:0;display:grid;place-items:center;padding:20px;
+  font-size:13px;line-height:1.6;color:var(--ink-3);text-align:center;white-space:pre-line;
+}
+.ph.has-img::after{display:none}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--brand);color:#1A1A1A;padding:12px 18px;border-radius:0 0 12px 0;font-weight:700}
+.skip:focus{left:0}
+
+.hdr{
+  position:fixed;inset:0 0 auto 0;z-index:100;height:var(--header-h);display:flex;align-items:center;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid var(--line);
+  transition:background-color .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease);
+}
+.hdr.stuck{box-shadow:0 1px 12px rgba(0,0,0,.05)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;width:100%;gap:24px}
+.logo{display:flex;align-items:center;gap:11px;color:var(--ink);white-space:nowrap;text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;background:var(--brand);
+  display:grid;place-items:center;flex:none;
+  box-shadow:0 1px 3px rgba(0,0,0,.10);
+}
+.logo .mark svg{width:18px;height:18px}
+.logo-txt{display:flex;flex-direction:column;gap:1px;line-height:1}
+.logo-main{
+  font-weight:700;font-size:19px;line-height:1.16;letter-spacing:-.045em;color:var(--ink);
+}
+.logo .sub{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:11px;font-weight:600;color:var(--ink-3);letter-spacing:.02em;
+}
+.logo .sub::before{
+  content:"";width:14px;height:2px;border-radius:2px;background:var(--brand);flex:none;
+}
+.logo .sub{font-size:11px;font-weight:500;color:var(--ink-3);letter-spacing:0}
+
+.ftr .logo-main{font-size:20px}
+
+.nav{display:flex;align-items:center;gap:4px;margin:0;padding:0}
+.nav > li{position:relative;list-style:none}
+.nav-top{display:flex;align-items:center;gap:5px;height:var(--header-h);padding:0 14px;background:none;border:0;cursor:pointer;font-size:15px;font-weight:500;color:var(--ink)}
+.nav-top svg{width:9px;height:9px;opacity:.5;transition:transform .25s var(--ease)}
+.nav > li:hover .nav-top svg, .nav > li:focus-within .nav-top svg{transform:rotate(180deg)}
+.drop{
+  position:absolute;top:calc(var(--header-h) - 6px);left:50%;transform:translate(-50%,8px);
+  min-width:200px;padding:8px;margin:0;list-style:none;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .22s var(--ease),transform .22s var(--ease),visibility .22s;
+}
+.nav > li:hover .drop, .nav > li:focus-within .drop{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}
+.drop a{display:block;padding:10px 14px;border-radius:10px;font-size:15px;color:var(--ink-2);transition:background-color .2s,color .2s}
+.drop a:hover{background:var(--bg-soft);color:var(--ink)}
+
+.hdr-right{display:flex;align-items:center;gap:14px}
+.hdr-tel{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:700;color:var(--ink);white-space:nowrap}
+.hdr-tel svg{width:15px;height:15px;color:var(--brand-deep)}
+
+.burger{display:none;position:relative;width:42px;height:42px;border:0;background:none;cursor:pointer;padding:0}
+.burger span{position:absolute;left:11px;width:20px;height:1.5px;background:var(--ink);border-radius:2px;transition:transform .3s var(--ease),opacity .2s;transform-origin:center}
+.burger span:nth-child(1){top:14px}
+.burger span:nth-child(2){top:20px}
+.burger span:nth-child(3){top:26px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+.mnav{
+  position:fixed;inset:var(--header-h) 0 0 0;z-index:99;background:var(--bg);
+  padding:24px var(--pad) 48px;overflow-y:auto;
+  transform:translateX(100%);transition:transform .38s var(--ease);display:none;
+}
+.mnav.open{transform:none}
+.mnav h3{font-size:13px;letter-spacing:.06em;color:var(--brand-deep);text-transform:uppercase;margin:28px 0 8px}
+.mnav h3:first-child{margin-top:0}
+.mnav a{display:block;padding:13px 0;font-size:19px;font-weight:500;color:var(--ink);border-bottom:1px solid var(--line)}
+.mnav .m-cta{margin-top:32px;display:grid;gap:10px}
+.mnav .m-cta .btn{height:52px}
+
+@media (max-width:1000px){
+  .nav,.hdr-tel{display:none}
+  .burger{display:block}
+  .mnav{display:block}
+  .logo .sub{display:none}
+}
+@media (max-width:720px){
+  .hdr-right > .btn{display:none}
+  .logo-main{font-size:16.5px}
+  .logo .sub{font-size:10px}
+  .logo .sub::before{width:11px}
+  .logo .mark{width:30px;height:30px;border-radius:10px}
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  position:relative;overflow:hidden;
+  padding-top:calc(var(--header-h) + 92px);padding-bottom:112px;
+  min-height:min(820px,92vh);display:flex;align-items:center;
+  background:linear-gradient(180deg, var(--brand-tint) 0%, var(--bg) 62%);
+}
+.hero-inner{position:relative;z-index:2;width:100%}
+
+/* 사진이 들어오면 밝은 글자로 전환 */
+.hero.has-photos h1,
+.hero.has-photos .lead{color:#fff}
+.hero.has-photos h1 .accent{color:var(--brand)}
+.hero.has-photos .pill{
+  background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.hero.has-photos .sl-btn{background:rgba(255,255,255,.18);color:#fff;box-shadow:none}
+.hero.has-photos .sl-btn:hover{background:rgba(255,255,255,.32)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;margin-bottom:26px;padding:8px 16px;border-radius:999px;
+  background:var(--brand);border:1px solid var(--brand);font-size:13px;font-weight:700;color:#1A1A1A;
+}
+.hero-badge svg{width:14px;height:14px}
+.hero h1 .accent{color:var(--brand-deep)}
+.hero h1 .nb{white-space:nowrap}
+.hero h1{text-wrap:balance}
+.hero .lead{margin-top:22px;max-width:44ch}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+
+/* 찾아갑니다 스트립 */
+.strip{background:var(--brand);color:#1A1A1A}
+.strip .wrap{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:10px 28px;padding-block:20px;text-align:center;
+}
+.strip b{font-size:16px;font-weight:700;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:8px}
+.strip b svg{width:15px;height:15px;flex:none}
+
+.consult{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:var(--shadow)}
+.consult h2{font-size:21px;margin-bottom:4px}
+.consult .small{margin-bottom:22px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:7px}
+.field label .req{color:var(--brand-deep);margin-left:3px}
+.field input,.field select,.field textarea{
+  width:100%;height:46px;padding:0 14px;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);
+  border:1px solid var(--line);border-radius:var(--radius-sm);
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);appearance:none;
+}
+.field textarea{height:auto;min-height:132px;padding:12px 14px;line-height:1.6;resize:vertical}
+.field select{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.5L6 8.5L10 4.5' stroke='%238A8A8A' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;background-size:12px;padding-right:38px;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--brand);box-shadow:0 0 0 4px color-mix(in srgb, var(--brand) 22%, transparent);
+}
+.field .hint{font-size:12.5px;color:var(--ink-3);margin-top:6px}
+.field.err input,.field.err select,.field.err textarea{border-color:#D93025}
+.msg{display:none;font-size:12.5px;color:#D93025;margin-top:6px}
+.field.err .msg{display:block}
+.field.err .hint{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+.agree{display:flex;gap:10px;align-items:flex-start;margin:18px 0 20px}
+.agree input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--brand-deep);flex:none;cursor:pointer}
+.agree label{font-size:13px;color:var(--ink-2);line-height:1.55;cursor:pointer}
+.agree.err label{color:#D93025}
+.agree a{text-decoration:underline;text-underline-offset:2px}
+
+.ok{display:none;text-align:center;padding:40px 12px}
+.ok.show{display:block}
+.ok .circle{width:56px;height:56px;border-radius:50%;background:var(--brand);display:grid;place-items:center;margin:0 auto 18px}
+.ok .circle svg{width:26px;height:26px;color:#1A1A1A}
+.ok h3{font-size:20px;margin-bottom:8px}
+.form-hidden{display:none}
+.send-err{display:none;margin-top:12px;font-size:13.5px;line-height:1.6;color:#D93025;text-align:center}
+.send-err.show{display:block}
+.send-err a{font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.btn[disabled]{opacity:.6;cursor:default;transform:none}
+
+@media (max-width:900px){
+  .hero{padding-top:calc(var(--header-h) + 44px);padding-bottom:72px;min-height:0}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .consult{padding:24px}
+  .strip .wrap{gap:8px 20px;padding-block:18px}
+  .strip b{font-size:14.5px}
+}
+
+/* ============================================================
+   히어로 배경 슬라이더
+   ============================================================ */
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.1s var(--ease);pointer-events:none}
+.slide.on{opacity:1;pointer-events:auto}
+.slide .ph{width:100%;height:100%;border:0;border-radius:0;background:transparent}
+.hero:not(.has-photos) .slide .ph{background:color-mix(in srgb, var(--bg-soft) 70%, transparent)}
+.hero .ph::after{
+  place-items:end center;padding:0 20px 74px;font-size:12px;color:var(--ink-3);opacity:.8;
+}
+.hero-scrim{
+  position:absolute;inset:0;opacity:0;transition:opacity .8s var(--ease);
+  background:linear-gradient(100deg, rgba(12,12,12,.80) 0%, rgba(12,12,12,.58) 42%, rgba(12,12,12,.22) 100%);
+}
+.hero.has-photos .hero-scrim{opacity:1}
+
+.sl-btn{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:3;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:color-mix(in srgb, var(--bg) 80%, transparent);color:var(--ink);
+  display:grid;place-items:center;box-shadow:var(--shadow);
+  transition:background-color .2s,transform .25s var(--ease),opacity .3s;
+  opacity:.55;
+}
+.hero:hover .sl-btn,.sl-btn:focus-visible{opacity:1}
+.sl-btn:hover{transform:translateY(-50%) scale(1.06)}
+.sl-btn svg{width:17px;height:17px}
+.sl-prev{left:16px}
+.sl-next{right:16px}
+.dots{position:absolute;left:0;right:0;bottom:22px;z-index:3;display:flex;justify-content:center;gap:8px}
+.dots button{
+  width:8px;height:8px;padding:0;border:0;border-radius:50%;cursor:pointer;
+  background:color-mix(in srgb, var(--ink) 28%, transparent);
+  transition:width .35s var(--ease),background-color .35s var(--ease);
+}
+.hero.has-photos .dots button{background:rgba(255,255,255,.55)}
+.dots button[aria-current="true"]{width:26px;border-radius:999px;background:var(--brand)}
+@media (max-width:900px){
+  .sl-btn{width:38px;height:38px;opacity:.9}
+  .sl-prev{left:8px}
+  .sl-next{right:8px}
+  .dots{bottom:14px}
+}
+@media (prefers-reduced-motion: reduce){ .slide,.hero-scrim{transition:none} }
+
+/* ============================================================
+   COMMON
+   ============================================================ */
+.cards{display:grid;gap:20px}
+.c3{grid-template-columns:repeat(3,1fr)}
+.c2{grid-template-columns:repeat(2,1fr)}
+.c4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:border-color .3s var(--ease)}
+.card:hover{border-color:var(--ink-3)}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--brand-tint);display:grid;place-items:center;margin-bottom:18px}
+.icon svg{width:21px;height:21px;color:var(--brand-deep)}
+.card h3{margin-bottom:8px}
+.card p{font-size:15px;line-height:1.65}
+.note{margin-top:20px;font-size:13.5px;color:var(--ink-3);line-height:1.7}
+@media (max-width:1000px){ .c4{grid-template-columns:1fr 1fr} }
+@media (max-width:900px){ .c3{grid-template-columns:1fr 1fr} }
+@media (max-width:640px){ .c3,.c2,.c4{grid-template-columns:1fr} .two{grid-template-columns:1fr} }
+
+/* 찾아가는 연수 3-step */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.step .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#1A1A1A;font-size:14px;font-weight:700;margin-bottom:16px}
+.step h3{margin-bottom:8px}
+.step p{font-size:15px;line-height:1.65}
+@media (max-width:860px){ .steps{grid-template-columns:1fr} }
+
+/* 제주 지도 */
+:root{
+  --map-can:#9BC94D; --map-can2:#A8D45F; --map-can-hi:#FFC300;
+  --map-cant:#D5D5CC; --map-cant2:#DEDED6; --map-cant-hi:#C3C3B8;
+  --map-line:#DDEFB8; --map-edge:#DDEFB8; --map-label:#FFFFFF;
+  --map-base:#DDEFB8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --map-can:#5E8232; --map-can2:#6B9139; --map-can-hi:#FFC300;
+    --map-cant:#33332F; --map-cant2:#3C3C37; --map-cant-hi:#4C4C45;
+    --map-line:#2A3A1C; --map-edge:#2A3A1C; --map-label:#FFFFFF;
+    --map-base:#2A3A1C;
+  }
+}
+.maparea{margin-top:28px;display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:start}
+.legend{grid-column:1 / -1;display:flex;gap:18px;flex-wrap:wrap}
+.lg{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--ink-2)}
+.lg i{width:14px;height:14px;border-radius:4px;display:inline-block;border:1px solid var(--map-edge)}
+.lg.can i{background:var(--map-can2)}
+.lg.cant i{background:var(--map-cant2)}
+.mapbox{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 14px}
+.jeju{width:100%;height:auto;display:block}
+.jeju .isle-base{fill:var(--map-base);pointer-events:none}
+.jeju .rg{
+  stroke:none;cursor:pointer;outline:none;
+  transition:fill .25s var(--ease);
+}
+.jeju .rg.can{fill:var(--map-can)}
+.jeju .rg.can.alt{fill:var(--map-can2)}
+.jeju .rg.cant{fill:var(--map-cant)}
+.jeju .rg.cant.alt{fill:var(--map-cant2)}
+.jeju .rg.can:hover,.jeju .rg.can.on{fill:var(--map-can-hi)}
+.jeju .rg.cant:hover,.jeju .rg.cant.on{fill:var(--map-cant-hi)}
+.jeju .rg:focus-visible{stroke:var(--brand-deep);stroke-width:5;stroke-linejoin:round}
+.jeju .udo-t{font-size:26px}
+.jeju .lbl{
+  fill:var(--map-label);font-size:34px;font-weight:700;letter-spacing:-.03em;
+  pointer-events:none;transition:fill .2s;
+  paint-order:stroke fill;stroke:rgba(0,0,0,.20);stroke-width:1.2;
+}
+.jeju .lbl.cant{fill:#6B6B62;stroke:rgba(255,255,255,.55);stroke-width:3}
+.jeju .lbl.on{fill:#1A1A1A}
+.jeju .rg.on{filter:drop-shadow(0 0 0 rgba(0,0,0,0))}
+.tip{
+  position:absolute;z-index:5;pointer-events:none;opacity:0;
+  transform:translate(-50%,-132%) scale(.94);
+  transition:opacity .18s var(--ease),transform .24s var(--spring);
+  background:var(--ink);color:var(--bg);font-size:13.5px;font-weight:700;line-height:1.4;
+  padding:9px 14px;border-radius:10px;white-space:nowrap;text-align:center;
+}
+.tip.show{opacity:1;transform:translate(-50%,-132%) scale(1)}
+.tip b{display:block;font-size:14.5px;margin-bottom:2px}
+.tip.cant{background:#D93025;color:#fff}
+.mapnote{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:14px;align-content:start}
+.deny-line{font-size:15.5px;line-height:1.6;color:var(--ink)}
+.deny-line b{color:#D93025;font-size:13px;letter-spacing:.02em}
+.map-hint{display:none;margin-top:10px;font-size:12.5px;color:var(--ink-3);text-align:center}
+@media (max-width:900px){
+  .maparea{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .mapbox{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:16px 12px}
+  .jeju{min-width:700px}
+  .jeju .lbl{font-size:40px}
+  .map-hint{display:block}
+}
+
+/* 지역 태그 */
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.area{
+  display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;
+  background:var(--brand-tint);border:1px solid var(--brand);font-size:14px;font-weight:700;color:var(--ink);
+}
+.area svg{width:13px;height:13px;color:var(--brand-deep);flex:none}
+
+/* 인사말 */
+.greet{display:grid;grid-template-columns:360px 1fr;gap:56px;align-items:start}
+.greet .ph{aspect-ratio:3/4}
+.greet .body{max-width:60ch;display:grid;gap:20px}
+.greet .body p{font-size:16.5px;line-height:1.8}
+.greet-lead{font-size:22px!important;font-weight:700;color:var(--ink);letter-spacing:-.03em;line-height:1.3!important}
+.sign{margin-top:12px;font-size:15px;color:var(--ink)}
+.sign b{font-size:19px;letter-spacing:-.02em}
+@media (max-width:860px){ .greet{grid-template-columns:1fr;gap:32px} .greet .ph{aspect-ratio:16/10} }
+
+/* 오시는 길 */
+.loc{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.loc .locmap{
+  position:relative;min-height:460px;height:100%;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg-soft);
+}
+.loc .locmap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:transparent;z-index:1}
+.map-fallback{
+  position:absolute;inset:0;z-index:0;display:grid;place-content:center;justify-items:center;gap:8px;
+  padding:24px;text-align:center;color:var(--ink-3);
+  background:
+    repeating-linear-gradient(0deg, transparent 0 38px, color-mix(in srgb, var(--line) 60%, transparent) 38px 39px),
+    repeating-linear-gradient(90deg, transparent 0 38px, color-mix(in srgb, var(--line) 60%, transparent) 38px 39px),
+    var(--bg-soft);
+}
+.map-fallback svg{width:30px;height:30px;color:var(--brand-deep)}
+.map-fallback b{font-size:16px;color:var(--ink)}
+.map-fallback span{font-size:13.5px}
+.map-open{
+  position:absolute;left:14px;bottom:14px;z-index:2;
+  display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
+  font-size:14px;font-weight:700;color:var(--ink);
+  transition:transform .25s var(--ease),background-color .2s;
+}
+.map-open:hover{transform:translateY(-1px)}
+.map-open svg{width:15px;height:15px;color:#03C75A}
+.loc .info{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:10px 26px 24px;display:grid;
+}
+.loc .row{padding:22px 0;border-bottom:1px solid var(--line)}
+.loc .row:last-of-type{border-bottom:0}
+.loc .row .k{font-size:12.5px;font-weight:700;color:var(--brand-deep);letter-spacing:.04em;margin-bottom:6px}
+.loc .row .v{font-size:15.5px;color:var(--ink);line-height:1.6}
+.loc .row .v .small{margin-top:4px}
+@media (max-width:860px){
+  .loc{grid-template-columns:1fr}
+  .loc .locmap{min-height:300px}
+}
+
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;margin-bottom:36px;width:fit-content}
+.tabs button{
+  height:40px;padding:0 20px;border:0;border-radius:12px;background:transparent;
+  font-size:14.5px;font-weight:700;color:var(--ink-2);cursor:pointer;white-space:nowrap;
+  transition:background-color .25s var(--ease),color .25s var(--ease);
+}
+.tabs button[aria-selected="true"]{background:var(--brand);color:#1A1A1A}
+.tabpanel[hidden]{display:none}
+.course-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:24px;font-size:14.5px;color:var(--ink-2)}
+.course-line .arrow{color:var(--brand-deep);font-weight:700}
+
+/* table */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:620px}
+caption{text-align:left;font-size:14px;color:var(--ink-3);padding-bottom:12px}
+th,td{padding:16px 14px;text-align:left;font-size:15px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--ink-3);border-bottom-color:var(--ink-3);padding-bottom:12px}
+tbody th{font-weight:700;color:var(--ink);white-space:nowrap}
+td{color:var(--ink-2)}
+td b{color:var(--ink);font-weight:700}
+td ul{margin:0;padding-left:16px;display:grid;gap:4px}
+td li{font-size:14.5px;line-height:1.6}
+.place{display:inline-block;margin-top:6px;font-size:12.5px;color:var(--brand-deep);font-weight:700}
+.num{font-variant-numeric:tabular-nums}
+
+/* price */
+.price{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px;display:flex;flex-direction:column;position:relative}
+.pcard.hot{border-color:var(--brand);background:var(--brand-tint)}
+.badge-hot{position:absolute;top:-11px;left:24px;background:var(--brand);color:#1A1A1A;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+.pcard .name{font-size:18px;font-weight:700;color:var(--ink)}
+.pcard .desc{font-size:13.5px;color:var(--ink-2);margin-top:6px;min-height:42px}
+.pcard .amt{margin:20px 0 2px;font-size:30px;font-weight:700;color:var(--ink);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.pcard .amt span{font-size:15px;font-weight:500;letter-spacing:-.01em;margin-left:2px}
+.pcard ul{list-style:none;margin:20px 0 24px;padding:0;display:grid;gap:10px}
+.pcard li{display:flex;gap:9px;font-size:14px;line-height:1.5}
+.pcard li svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--brand-deep)}
+.pcard .btn{margin-top:auto}
+@media (max-width:1000px){ .price{grid-template-columns:1fr 1fr} }
+@media (max-width:600px){ .price{grid-template-columns:1fr} .pcard .desc{min-height:0} }
+
+/* 단일 수강료 */
+.onefee{
+  background:var(--card);border:1px solid var(--brand);border-radius:20px;
+  padding:40px;display:grid;grid-template-columns:1fr 1.15fr;gap:32px 48px;align-items:center;
+}
+.onefee-main{text-align:left}
+.onefee-k{font-size:15px;font-weight:700;color:var(--brand-deep);letter-spacing:-.01em}
+.onefee-v{margin-top:6px;color:var(--ink);letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.onefee-v b{font-size:clamp(46px,6vw,68px);font-weight:700}
+.onefee-v span{font-size:22px;font-weight:500;margin-left:4px;letter-spacing:-.02em}
+.onefee-tax{margin-top:12px;font-size:14px;color:var(--ink-3)}
+.onefee-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.onefee-list li{display:flex;gap:10px;font-size:15px;line-height:1.55;color:var(--ink-2)}
+.onefee-list li svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--brand-deep)}
+.onefee > .btn{grid-column:1 / -1}
+@media (max-width:820px){
+  .onefee{grid-template-columns:1fr;padding:32px 24px;gap:24px}
+}
+
+/* 시간제 연습 */
+.hourly{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:36px 40px;
+  display:grid;grid-template-columns:1fr 240px;gap:32px 40px;align-items:center;
+}
+.hourly-body h3{margin-bottom:14px}
+.hourly-body p{font-size:16px;line-height:1.75;max-width:60ch}
+.hourly-body ul{list-style:none;margin:20px 0 24px;padding:0;display:grid;gap:11px}
+.hourly-body li{display:flex;gap:10px;font-size:15px;line-height:1.55;color:var(--ink-2)}
+.hourly-body li svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--brand-deep)}
+.hourly-fee{
+  background:var(--brand-tint);border:1px solid var(--brand);border-radius:16px;
+  padding:26px 20px;text-align:center;
+}
+.hourly-fee .k{font-size:14px;font-weight:700;color:var(--brand-deep)}
+.hourly-fee .v{margin-top:4px;color:var(--ink);letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums}
+.hourly-fee .v b{font-size:38px;font-weight:700}
+.hourly-fee .v span{font-size:17px;font-weight:500;margin-left:3px}
+.hourly-fee .t{margin-top:10px;font-size:13px;color:var(--ink-3)}
+@media (max-width:820px){ .hourly{grid-template-columns:1fr;padding:28px 24px} }
+
+/* channels */
+.ch-card{display:flex;flex-direction:column;align-items:flex-start}
+.ch-logo{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;margin-bottom:20px;flex:none}
+.ch-logo svg{width:26px;height:26px}
+.ch-kakao{background:#FEE500;color:#3C1E1E}
+.ch-naver{background:#03C75A;color:#fff}
+.ch-drive{background:var(--brand);color:#1A1A1A}
+.ch-tel{background:var(--ink);color:var(--bg)}
+.ch-card h3{margin-bottom:8px}
+.ch-card p{flex:1;margin-bottom:22px}
+
+/* notice */
+.notice{border-top:1px solid var(--ink-3)}
+.nt{border-bottom:1px solid var(--line)}
+.nt-head{width:100%;display:flex;align-items:center;gap:18px;padding:20px 4px;background:none;border:0;cursor:pointer;text-align:left}
+.nt-head:hover .nt-title{color:var(--brand-deep)}
+.nt-no{width:44px;flex:none;font-size:13px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.nt-no .tag{background:var(--brand);color:#1A1A1A;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.nt-title{flex:1;font-size:16px;font-weight:500;color:var(--ink);transition:color .2s}
+.nt-meta{display:flex;gap:20px;font-size:13px;color:var(--ink-3);flex:none;font-variant-numeric:tabular-nums}
+.nt-body{display:none;padding:0 4px 26px 66px;font-size:15px;line-height:1.75;color:var(--ink-2)}
+.nt.open .nt-body{display:block}
+.nt-head .chev{width:12px;height:12px;color:var(--ink-3);flex:none;transition:transform .3s var(--ease)}
+.nt.open .chev{transform:rotate(180deg)}
+@media (max-width:720px){ .nt-meta{display:none} .nt-body{padding-left:4px} }
+
+/* faq */
+.faq{border-top:1px solid var(--ink-3)}
+.fq{border-bottom:1px solid var(--line)}
+.fq-head{width:100%;display:flex;align-items:flex-start;gap:16px;padding:24px 4px;background:none;border:0;cursor:pointer;text-align:left}
+.fq-q{flex:none;width:20px;font-size:17px;font-weight:700;color:var(--brand-deep);line-height:1.5}
+.fq-t{flex:1;font-size:17px;font-weight:500;color:var(--ink);line-height:1.5}
+.fq-head .chev{width:13px;height:13px;color:var(--ink-3);flex:none;margin-top:6px;transition:transform .3s var(--ease)}
+.fq.open .chev{transform:rotate(180deg)}
+.fq-body{display:none;padding:0 4px 26px 36px;font-size:15.5px;line-height:1.75;color:var(--ink-2)}
+.fq.open .fq-body{display:block}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.ci{display:grid;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:6px 26px}
+.ci .row{display:flex;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.ci .row:last-child{border-bottom:0}
+.ci .ic{width:36px;height:36px;border-radius:11px;background:var(--brand-tint);display:grid;place-items:center;flex:none}
+.ci .ic svg{width:17px;height:17px;color:var(--brand-deep)}
+.ci .k{font-size:15px;font-weight:700;color:var(--ink)}
+.ci .v{font-size:14px;color:var(--ink-2);margin-top:2px}
+.cform{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px}
+@media (max-width:860px){ .contact{grid-template-columns:1fr;gap:28px} .cform{padding:24px} }
+
+/* gallery */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.filters button{
+  height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  font-size:14px;font-weight:500;color:var(--ink-2);cursor:pointer;
+  transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease);
+}
+.filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#1A1A1A;font-weight:700}
+.gal{columns:3;column-gap:16px}
+@media (max-width:860px){ .gal{columns:2} }
+@media (max-width:520px){ .gal{columns:1} }
+.gitem{break-inside:avoid;margin-bottom:16px;width:100%;padding:0;border:0;background:none;cursor:pointer;display:block;text-align:left}
+.gitem .ph{transition:transform .4s var(--ease)}
+.gitem:hover .ph{transform:scale(.985)}
+.gitem .cap{display:block;margin-top:10px;font-size:13.5px;color:var(--ink-2)}
+.r45{aspect-ratio:4/5}
+.r43{aspect-ratio:4/3}
+.r11{aspect-ratio:1/1}
+.r34{aspect-ratio:3/4}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:200;background:rgba(10,10,10,.92);display:none;place-items:center;padding:24px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lb.open{display:grid}
+.lb-inner{max-width:860px;width:100%}
+.lb-stage{width:100%;aspect-ratio:4/3;background:#1c1c1c;border-radius:var(--radius);overflow:hidden;display:grid;place-items:center}
+.lb-stage img{width:100%;height:100%;object-fit:contain}
+.lb-stage .empty{color:#9a9a94;font-size:14px;text-align:center;padding:20px;white-space:pre-line}
+.lb-cap{color:#fff;text-align:center;margin-top:18px;font-size:15px}
+.lb-close,.lb-prev,.lb-next{position:absolute;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;transition:background-color .2s}
+.lb-close:hover,.lb-prev:hover,.lb-next:hover{background:rgba(255,255,255,.24)}
+.lb-close{top:20px;right:20px}
+.lb-prev{left:20px;top:50%;transform:translateY(-50%)}
+.lb-next{right:20px;top:50%;transform:translateY(-50%)}
+.lb svg{width:18px;height:18px}
+@media (max-width:640px){ .lb-prev{left:8px} .lb-next{right:8px} }
+
+/* 전화 연결 안내 시트 (미리보기 등 전화가 막힌 환경용) */
+.callwrap{
+  position:fixed;inset:0;z-index:250;display:none;place-items:center;padding:20px;
+  background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.callwrap.open{display:grid}
+.callbox{
+  width:100%;max-width:360px;background:var(--card);border:1px solid var(--line);
+  border-radius:20px;padding:28px 24px 22px;text-align:center;box-shadow:var(--shadow);
+}
+.callbox .ic{width:52px;height:52px;border-radius:50%;background:var(--brand);display:grid;place-items:center;margin:0 auto 16px}
+.callbox .ic svg{width:23px;height:23px;color:#1A1A1A}
+.callbox .num{font-size:26px;font-weight:700;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.callbox .why{margin-top:10px;font-size:13.5px;line-height:1.6;color:var(--ink-3)}
+.callbox .acts2{display:grid;gap:9px;margin-top:20px}
+.callbox .acts2 .btn{width:100%}
+.callbox .close{margin-top:12px;background:none;border:0;font-size:13.5px;color:var(--ink-3);cursor:pointer}
+.copied{margin-top:10px;font-size:13px;font-weight:700;color:var(--brand-deep);opacity:0;transition:opacity .2s}
+.copied.show{opacity:1}
+
+/* ============================================================
+   FLOATING
+   ============================================================ */
+.fab-wrap{position:fixed;right:20px;z-index:90;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.fab-list{display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin-bottom:2px}
+.fab-item{
+  display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 18px 0 14px;border-radius:999px;
+  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);
+  font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap;cursor:pointer;
+  opacity:0;transform:translateY(10px) scale(.96);pointer-events:none;
+  transition:opacity .3s var(--ease),transform .3s var(--ease);
+}
+.fab-wrap.open .fab-item{opacity:1;transform:none;pointer-events:auto}
+.fab-wrap.open .fab-item:nth-child(1){transition-delay:.12s}
+.fab-wrap.open .fab-item:nth-child(2){transition-delay:.08s}
+.fab-wrap.open .fab-item:nth-child(3){transition-delay:.04s}
+.fab-wrap.open .fab-item:nth-child(4){transition-delay:0s}
+.fab-wrap.open .fab-item:nth-child(5){transition-delay:0s}
+.fab-item .ic{width:24px;height:24px;border-radius:8px;display:grid;place-items:center;flex:none}
+.fab-item .ic svg{width:14px;height:14px}
+.ic-tel{background:var(--brand-tint);color:var(--brand-deep)}
+.ic-kakao{background:#FEE500;color:#3C1E1E}
+.ic-naver{background:#03C75A;color:#fff}
+.ic-form{background:var(--ink);color:var(--bg)}
+.ic-drive{background:var(--brand);color:#1A1A1A}
+.fab{width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;background:var(--brand);color:#1A1A1A;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.16);transition:transform .3s var(--ease)}
+.fab:hover{transform:scale(1.05)}
+.fab .lbl{font-size:10px;font-weight:700;line-height:1;margin-top:2px}
+.fab svg{width:19px;height:19px;transition:transform .3s var(--ease)}
+.fab-wrap.open .fab svg{transform:rotate(45deg)}
+.fab-wrap.open .fab .lbl{display:none}
+@media (prefers-reduced-motion: reduce){ .fab-item{transition:none} }
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.ftr{background:var(--bg-soft);border-top:1px solid var(--line);padding:72px 0 40px}
+.ftr-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+.ftr h4{font-size:13px;letter-spacing:.05em;color:var(--ink-3);text-transform:uppercase;margin-bottom:16px}
+.ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ftr li a{font-size:14.5px;color:var(--ink-2);transition:color .2s}
+.ftr li a:hover{color:var(--ink)}
+.ftr-brand .logo{margin-bottom:18px;align-items:center}
+.ftr-info{display:grid;gap:6px;font-size:13.5px;color:var(--ink-3);line-height:1.6}
+.ftr-info b{color:var(--ink-2);font-weight:500}
+.ftr-bot{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.ftr-bot .links{display:flex;gap:20px;font-size:13.5px}
+.ftr-bot .cp{font-size:13px;color:var(--ink-3)}
+@media (max-width:860px){ .ftr-grid{grid-template-columns:1fr 1fr;gap:36px} }
+@media (max-width:520px){ .ftr-grid{grid-template-columns:1fr} }
+
+@media (max-width:640px){
+  :root{--sect:72px;--pad:20px}
+  body{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="경일자동차운전학원 홈">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 16.5h16M6.5 16.5v2.2M17.5 16.5v2.2M5 16.5l1.7-6.2A2 2 0 0 1 8.6 8.8h6.8a2 2 0 0 1 1.9 1.5l1.7 6.2M7.5 13h9" stroke="#1A1A1A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="logo-txt">
+        <span class="logo-main">경일자동차운전학원</span>
+        <span class="sub">찾아가는 운전연수</span>
+      </span>
+    </a>
+
+    <nav aria-label="주 메뉴">
+      <ul class="nav">
+        <li>
+          <button class="nav-top" aria-haspopup="true" aria-expanded="false">학원소개 <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="drop">
+            <li><a href="#greeting">인사말</a></li>
+            <li><a href="#location">오시는 길</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="nav-top" aria-haspopup="true" aria-expanded="false">교육안내 <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="drop">
+            <li><a href="#visit">찾아가는 운전연수</a></li>
+            <li><a href="#prepare">준비물</a></li>
+            <li><a href="#curriculum">시간표</a></li>
+            <li><a href="#tuition">교육 수강료</a></li>
+            <li><a href="#hourly">시간제 연습</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="nav-top" aria-haspopup="true" aria-expanded="false">온라인신청 <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="drop">
+            <li><a href="#online">운전결심</a></li>
+            <li><a href="#online">네이버 톡톡</a></li>
+            <li><a href="#online">운전결심</a></li>
+          </ul>
+        </li>
+        <li>
+          <button class="nav-top" aria-haspopup="true" aria-expanded="false">커뮤니티 <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="drop">
+            <li><a href="#notice">공지사항</a></li>
+            <li><a href="#qna">Q&amp;A</a></li>
+            <li><a href="#contact">문의하기</a></li>
+            <li><a href="#gallery">포토갤러리</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="hdr-right">
+      <a class="hdr-tel" href="tel:0647997780" target="_top">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        064-799-7780
+      </a>
+      <a class="btn btn-primary btn-sm" href="#apply">상담신청</a>
+      <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-label="모바일 메뉴">
+  <h3>학원소개</h3>
+  <a href="#greeting">인사말</a>
+  <a href="#location">오시는 길</a>
+  <h3>교육안내</h3>
+  <a href="#visit">찾아가는 운전연수</a>
+  <a href="#prepare">준비물</a>
+  <a href="#curriculum">시간표</a>
+  <a href="#tuition">교육 수강료</a>
+  <a href="#hourly">시간제 연습</a>
+  <h3>온라인신청</h3>
+  <a href="#online">운전결심 · 네이버 톡톡 · 카카오채널</a>
+  <h3>커뮤니티</h3>
+  <a href="#notice">공지사항</a>
+  <a href="#qna">Q&amp;A</a>
+  <a href="#contact">문의하기</a>
+  <a href="#gallery">포토갤러리</a>
+  <div class="m-cta">
+    <a class="btn btn-primary btn-full" href="#apply">무료 상담 신청</a>
+    <a class="btn btn-ghost btn-full" href="tel:0647997780" target="_top">064-799-7780 전화하기</a>
+    <a class="btn btn-ghost btn-full" href="tel:01026955684" target="_top">010-2695-5684 (휴대폰)</a>
+  </div>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero" id="apply" aria-label="상담 신청">
+  <!-- ===== 배경 전경 슬라이드 =====
+       TODO: HTML 파일과 같은 폴더에 images 폴더를 만들고 slide-1.jpg ~ slide-4.jpg 를 넣으세요.
+             사진이 들어가면 배경 전체가 사진으로 바뀌고 글자가 흰색으로 전환됩니다.
+             장수를 늘리려면 .slide 블록과 dots 안 button 을 같이 하나씩 추가하세요. -->
+  <div class="hero-bg" aria-label="학원 전경 사진" aria-roledescription="carousel">
+    <div class="slides" id="slides">
+      <div class="slide on" role="group" aria-roledescription="slide" aria-label="1 / 4">
+        <div class="ph" data-ph="학원 전경 1 · images/slide-1.jpg"><img src="images/slide-1.jpg" alt="경일운전학원 전경"></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 / 4">
+        <div class="ph" data-ph="학원 전경 2 · images/slide-2.jpg"><img src="images/slide-2.jpg" alt="경일운전학원 교육장"></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 / 4">
+        <div class="ph" data-ph="학원 전경 3 · images/slide-3.jpg"><img src="images/slide-3.jpg" alt="경일운전학원 연수 차량"></div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 / 4">
+        <div class="ph" data-ph="학원 전경 4 · images/slide-4.jpg"><img src="images/slide-4.jpg" alt="경일운전학원 도로연수"></div>
+      </div>
+    </div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <button class="sl-btn sl-prev" id="slPrev" aria-label="이전 사진"><svg viewBox="0 0 24 24" fill="none"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="sl-btn sl-next" id="slNext" aria-label="다음 사진"><svg viewBox="0 0 24 24" fill="none"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="dots" id="slDots" role="tablist" aria-label="사진 선택">
+      <button role="tab" aria-current="true" aria-label="1번 사진"></button>
+      <button role="tab" aria-current="false" aria-label="2번 사진"></button>
+      <button role="tab" aria-current="false" aria-label="3번 사진"></button>
+      <button role="tab" aria-current="false" aria-label="4번 사진"></button>
+    </div>
+  </div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.2 4.6 6.1v5.6c0 4.6 3.1 8.6 7.4 9.6 4.3-1 7.4-5 7.4-9.6V6.1L12 3.2Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 12.2l2.1 2.1 4-4.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          경찰청 지정 제21007호
+        </span>
+        <h1 class="t-hero"><span class="nb">장롱면허 <span class="accent">탈출!</span></span><br><span class="nb">집 앞으로 찾아가는</span><br><span class="nb">도로연수</span></h1>
+        <p class="lead">운전연수 전문. 상담 후 수강 예약을 하시면 강사가 계신 곳으로 직접 찾아갑니다.</p>
+        <div class="trust">
+          <span class="pill"><span class="dot" aria-hidden="true"></span>경력 20년 이상 전문강사</span>
+          <span class="pill"><span class="dot" aria-hidden="true"></span>제주시내 · 서귀포시내 전지역 방문</span>
+          <span class="pill"><span class="dot" aria-hidden="true"></span>장내기능 · 도로주행 시간제 연습 가능</span>
+          <span class="pill"><span class="dot" aria-hidden="true"></span>직장인 야간반 · 주말반</span>
+        </div>
+      </div>
+
+      <div class="consult">
+        <form id="quickForm" novalidate>
+          <input type="hidden" name="신청경로" value="첫화면 무료상담신청">
+          <div class="form-body">
+            <h2>무료 상담 신청</h2>
+            <p class="small">어디로 갈지만 알려 주세요. 담당자가 바로 연락드립니다.</p>
+
+            <div class="field" data-f>
+              <label for="q-name">이름<span class="req">*</span></label>
+              <input type="text" id="q-name" name="이름" autocomplete="name" placeholder="홍길동" required>
+              <span class="msg">이름을 입력해 주세요.</span>
+            </div>
+
+            <div class="field" data-f>
+              <label for="q-tel">연락처<span class="req">*</span></label>
+              <input type="tel" id="q-tel" name="연락처" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" required>
+              <span class="msg">연락 가능한 번호를 입력해 주세요.</span>
+            </div>
+
+            <div class="field" data-f>
+              <label for="q-area">방문 희망 지역<span class="req">*</span></label>
+              <input type="text" id="q-area" name="방문희망지역" placeholder="예) 제주시 노형동" required>
+              <span class="hint">동/읍/면까지만 적어 주셔도 됩니다. 예) 제주시 노형동</span>
+              <span class="msg">방문 희망 지역을 입력해 주세요.</span>
+            </div>
+
+            <div class="two">
+              <div class="field" data-f>
+                <label for="q-type">희망 과정<span class="req">*</span></label>
+                <select id="q-type" name="희망과정" required>
+                  <option value="">선택</option>
+                  <option>입문반 (10시간)</option>
+                  <option>기본반 (6시간)</option>
+                  <option>심화반 (6시간)</option>
+                  <option>주차 맞춤반 (4시간)</option>
+                  <option>아직 모르겠어요</option>
+                </select>
+                <span class="msg">희망 과정을 선택해 주세요.</span>
+              </div>
+              <div class="field" data-f>
+                <label for="q-time">상담 희망시간</label>
+                <select id="q-time" name="상담희망시간">
+                  <option value="">아무때나</option>
+                  <option>오전 (06:00~12:00)</option>
+                  <option>오후 (12:00~17:00)</option>
+                  <option>저녁 (17:00~20:00)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="agree" data-agree>
+              <input type="checkbox" id="q-agree" required>
+              <label for="q-agree">상담 진행을 위한 <a href="#privacy">개인정보 수집·이용</a>에 동의합니다. (이름, 연락처, 방문 희망 지역 / 상담 완료 후 3개월 보관)</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">무료 상담 신청하기</button>
+            <p class="send-err" data-err>전송에 실패했습니다. 번거로우시겠지만 <a href="tel:0647997780" target="_top">064-799-7780</a>으로 전화 주세요.</p>
+          </div>
+
+          <div class="ok" data-ok role="status" aria-live="polite">
+            <div class="circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>신청이 접수되었습니다</h3>
+            <p class="small">남겨주신 지역으로 방문 가능한 일정을 확인해 연락드리겠습니다.<br>급하신 경우 064-799-7780으로 전화 주세요.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 찾아갑니다 스트립 ============================ -->
+<div class="strip" aria-label="찾아가는 운전연수 안내">
+  <div class="wrap">
+    <b><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="2"/></svg>제주시내 전지역 찾아갑니다</b>
+    <b><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="2"/></svg>서귀포시내 전지역 찾아갑니다</b>
+    <b><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 7v5.2l3.2 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2"/></svg>원하는 시간, 원하는 장소로 찾아갑니다</b>
+  </div>
+</div>
+
+<!-- ============================ 온라인신청 ============================ -->
+<section class="soft" id="online">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">온라인신청</div>
+      <h2 class="t-sect">가장 편한 방법으로 연락 주세요</h2>
+      <p class="lead">연락만 주시면 원하는 시간, 원하는 장소로 찾아갑니다.</p>
+    </div>
+    <!-- TODO: 각 채널의 실제 링크로 href 교체 -->
+    <div class="cards c4 rv">
+      <article class="card ch-card">
+        <div class="ch-logo ch-tel" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="t-card">전화상담</h3>
+        <p>가장 빠릅니다. 매일 06:00~20:00 사이에 언제든 전화 주세요.</p>
+        <a class="btn btn-primary btn-sm" href="tel:0647997780" target="_top">064-799-7780</a>
+        <a class="btn btn-ghost btn-sm" href="tel:01026955684" target="_top" style="margin-top:8px">010-2695-5684</a>
+      </article>
+
+      <article class="card ch-card">
+        <div class="ch-logo ch-drive" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 16.5h16M6.5 16.5v2.2M17.5 16.5v2.2M5 16.5l1.7-6.2A2 2 0 0 1 8.6 8.8h6.8a2 2 0 0 1 1.9 1.5l1.7 6.2M7.5 13h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="t-card">운전결심</h3>
+        <p>운전을 시작할 땐, 운전결심. 앱·웹에서 학원 조회와 방문연수 신청을 진행하실 수 있습니다.</p>
+        <a class="btn btn-primary btn-sm" href="https://naver.me/xDYafxCb" target="_blank" rel="noopener">운전결심 바로가기</a>
+      </article>
+
+      <article class="card ch-card">
+        <div class="ch-logo ch-naver" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h5.2l5.4 8.1V4H20v16h-5.2L9.4 11.9V20H4V4Z"/></svg>
+        </div>
+        <h3 class="t-card">네이버 톡톡</h3>
+        <p>네이버 플레이스에서 위치와 후기를 확인하고 바로 문의하실 수 있습니다.</p>
+        <a class="btn btn-ghost btn-sm" href="https://map.naver.com/p/entry/place/17025735" target="_blank" rel="noopener">네이버 플레이스 바로가기</a>
+      </article>
+
+      <article class="card ch-card">
+        <div class="ch-logo ch-kakao" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.6c-4.9 0-8.9 3.1-8.9 6.9 0 2.4 1.6 4.6 4.1 5.8-.2.7-.7 2.5-.8 2.9-.1.5.2.5.4.4.2-.1 2.6-1.8 3.7-2.5.5.1 1 .1 1.5.1 4.9 0 8.9-3.1 8.9-6.9S16.9 3.6 12 3.6Z"/></svg>
+        </div>
+        <h3 class="t-card">카카오채널</h3>
+        <p>카카오톡으로 편하게 문의하세요. 채널 추가 후 바로 상담 가능합니다.</p>
+        <a class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener">카카오채널 바로가기</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 찾아가는 운전연수 ============================ -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">교육안내</div>
+      <h2 class="t-sect">찾아가는 운전연수</h2>
+      <p class="lead">수강생의 편의를 위해 제주시내 및 서귀포시내 전지역으로 찾아갑니다. 오시느라 시간 쓰지 마세요.</p>
+    </div>
+
+    <div class="steps rv">
+      <article class="step">
+        <span class="n" aria-hidden="true">1</span>
+        <h3 class="t-card">전화 또는 온라인 상담</h3>
+        <p>지금 운전 경험과 어려운 부분, 그리고 어디로 가면 되는지 말씀해 주세요.</p>
+      </article>
+      <article class="step">
+        <span class="n" aria-hidden="true">2</span>
+        <h3 class="t-card">장소와 시간 약속</h3>
+        <p>댁 앞, 직장 앞, 자주 다니는 길 어디든 좋습니다. 매일 06:00~20:00 중에 잡습니다.</p>
+      </article>
+      <article class="step">
+        <span class="n" aria-hidden="true">3</span>
+        <h3 class="t-card">그 자리에서 바로 시작</h3>
+        <p>실제로 다니실 길 위에서 배웁니다. 주차가 어려우면 주차만, 고속도로가 무서우면 고속도로만.</p>
+      </article>
+    </div>
+
+    <div class="cards c3 rv" style="margin-top:20px">
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
+        </div>
+        <h3 class="t-card">내가 다닐 길로 찾아갑니다</h3>
+        <p>출퇴근길, 아이 등하원길, 자주 가는 마트 주차장. 실제로 운전하실 곳을 그대로 연습합니다.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5.2l3.2 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="t-card">직장인 야간반 · 주말반</h3>
+        <p>퇴근 후에도, 주말에도 찾아갑니다. 매일 06:00부터 20:00까지 운영하니 출근 전 시간대도 가능합니다.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 17h16M7 17v2M17 17v2M5 17l1.8-6.4A2 2 0 0 1 8.7 9.1h6.6a2 2 0 0 1 1.9 1.5L19 17M8 13.4h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="t-card">1:1 맞춤교육</h3>
+        <p>여럿이 나눠 타지 않습니다. 주차만 집중하는 4시간 맞춤반부터 10시간 입문반까지, 필요한 것만 골라 배웁니다.</p>
+      </article>
+    </div>
+
+    <div class="rv" style="margin-top:72px">
+      <h3 class="t-sub" style="margin-bottom:8px">방문 가능 지역</h3>
+      <p class="small">지도 위 지역에 마우스를 올리거나 손가락으로 눌러 보세요. 방문 가능 여부가 표시됩니다.</p>
+
+      <div class="maparea">
+        <div class="legend">
+          <span class="lg can"><i aria-hidden="true"></i>방문 가능</span>
+          <span class="lg cant"><i aria-hidden="true"></i>방문 불가</span>
+        </div>
+
+        <div class="mapbox" id="mapbox">
+        <svg class="jeju" viewBox="0 0 1503.0 773.0" role="img" aria-labelledby="jejuT jejuD">
+          <title id="jejuT">제주 방문연수 가능 지역 지도</title>
+          <desc id="jejuD">제주시, 서귀포시, 애월읍, 한림읍, 한경면, 대정읍, 안덕면, 중문은 방문 가능하며 조천읍, 구좌읍, 성산읍, 표선면, 남원읍, 우도는 방문이 어렵습니다.</desc>
+          <path class="isle-base" d="M209.5,763.0 L188.5,761.0 L168.5,750.0 L114.0,670.5 L89.5,646.0 L51.5,615.0 L32.0,593.5 L16.0,565.5 L10.0,544.5 L10.0,525.5 L15.0,511.5 L10.0,488.5 L10.0,466.5 L18.0,444.5 L43.0,412.5 L72.0,347.5 L95.5,320.0 L123.5,302.0 L152.5,292.0 L172.5,274.0 L219.5,244.0 L236.0,228.5 L249.0,203.5 L260.5,190.0 L289.5,169.0 L317.5,160.0 L346.5,135.0 L387.5,124.0 L407.5,113.0 L432.5,106.0 L450.5,107.0 L484.5,115.0 L509.5,115.0 L555.5,105.0 L608.5,99.0 L620.5,94.0 L640.5,78.0 L659.5,71.0 L685.5,71.0 L723.5,60.0 L758.5,65.0 L777.5,64.0 L804.5,53.0 L832.5,48.0 L888.5,21.0 L911.5,15.0 L940.5,17.0 L976.5,32.0 L1003.5,32.0 L1025.5,27.0 L1058.5,13.0 L1108.5,10.0 L1131.5,15.0 L1167.5,34.0 L1216.5,35.0 L1227.5,39.0 L1243.0,55.5 L1250.0,88.5 L1273.5,116.0 L1278.5,119.0 L1315.5,123.0 L1328.5,130.0 L1339.0,141.5 L1346.0,166.5 L1358.0,180.5 L1363.0,191.5 L1363.0,204.5 L1350.0,233.5 L1349.0,249.5 L1356.5,262.0 L1370.5,268.0 L1380.0,277.5 L1385.0,288.5 L1385.0,303.5 L1371.0,331.5 L1371.0,338.5 L1380.0,361.5 L1377.0,376.5 L1349.0,404.5 L1332.0,445.5 L1317.5,459.0 L1284.5,477.0 L1245.0,529.5 L1208.0,558.5 L1195.0,599.5 L1175.5,619.0 L1149.5,628.0 L1098.5,631.0 L1081.5,635.0 L1043.5,666.0 L1019.5,675.0 L986.5,676.0 L938.5,671.0 L882.5,675.0 L868.5,681.0 L840.5,708.0 L814.5,725.0 L785.5,734.0 L757.5,738.0 L718.5,738.0 L651.5,725.0 L631.5,726.0 L588.5,736.0 L566.5,735.0 L531.5,722.0 L493.5,719.0 L484.0,713.5 L462.5,688.0 L448.5,682.0 L427.5,682.0 L392.5,690.0 L373.5,690.0 L353.5,685.0 L334.5,675.0 L311.5,674.0 L291.5,679.0 L272.5,690.0 L255.0,710.5 L237.0,749.5 L221.5,760.0 L209.5,763.0 Z"/>
+          <path class="isle-base" d="M1450.5,275.0 L1435.5,273.0 L1409.5,260.0 L1397.0,249.5 L1392.0,237.5 L1394.0,219.5 L1406.0,201.5 L1415.0,180.5 L1429.5,170.0 L1441.5,170.0 L1476.5,183.0 L1488.0,193.5 L1493.0,206.5 L1490.0,224.5 L1474.0,245.5 L1468.0,260.5 L1460.5,270.0 L1450.5,275.0 Z"/>
+            <path class="rg can" d="M116.5,503.0 L110.5,503.0 L105.0,497.5 L101.0,468.5 L87.5,451.0 L69.5,444.0 L41.5,447.0 L37.0,443.5 L59.0,413.5 L76.0,371.5 L93.0,343.5 L121.5,320.0 L157.5,307.0 L188.0,359.5 L203.5,371.0 L232.5,380.0 L253.5,392.0 L270.0,408.5 L282.0,432.5 L266.5,451.0 L256.5,456.0 L239.5,455.0 L228.5,460.0 L206.5,483.0 L176.5,484.0 L160.5,492.0 L136.5,490.0 L116.5,503.0 Z" tabindex="0" role="button" data-n="한경면" data-ok="1" aria-label="한경면 방문연수 가능"/>
+            <path class="rg can alt" d="M293.5,427.0 L288.0,426.5 L273.0,400.5 L256.5,385.0 L239.5,375.0 L199.5,360.0 L185.0,341.5 L165.0,301.5 L184.5,284.0 L211.5,268.0 L241.5,245.0 L269.5,202.0 L293.5,184.0 L315.5,178.0 L320.0,194.5 L320.0,213.5 L315.0,234.5 L316.0,262.5 L326.0,289.5 L347.0,317.5 L347.0,348.5 L355.5,358.0 L384.5,370.0 L407.0,399.5 L400.5,403.0 L385.5,403.0 L368.5,398.0 L356.5,398.0 L341.5,404.0 L315.5,425.0 L293.5,427.0 Z" tabindex="0" role="button" data-n="한림읍" data-ok="1" aria-label="한림읍 방문연수 가능"/>
+            <path class="rg can" d="M506.5,416.0 L486.5,413.0 L460.5,399.0 L415.5,394.0 L404.0,384.5 L386.5,362.0 L355.0,347.5 L354.0,314.5 L334.0,288.5 L327.0,274.5 L322.0,252.5 L328.0,208.5 L324.0,173.5 L352.5,149.0 L390.5,139.0 L427.5,122.0 L447.5,122.0 L481.5,130.0 L511.5,130.0 L537.0,125.5 L535.0,150.5 L538.0,162.5 L547.5,173.0 L561.5,179.0 L567.0,185.5 L558.0,226.5 L559.0,266.5 L565.0,286.5 L583.0,314.5 L624.5,356.0 L653.5,376.0 L664.0,395.5 L623.5,400.0 L609.5,395.0 L599.5,395.0 L577.5,403.0 L536.5,400.0 L516.5,408.0 L506.5,416.0 Z" tabindex="0" role="button" data-n="애월읍" data-ok="1" aria-label="애월읍 방문연수 가능"/>
+            <path class="rg can alt" d="M687.5,399.0 L676.5,398.0 L662.0,374.5 L613.5,335.0 L578.0,294.5 L569.0,274.5 L565.0,252.5 L567.0,217.5 L575.0,187.5 L567.5,174.0 L552.5,167.0 L545.0,159.5 L542.0,149.5 L545.0,124.5 L557.5,120.0 L611.5,114.0 L626.5,108.0 L648.5,91.0 L661.5,86.0 L692.5,85.0 L719.5,76.0 L775.5,80.0 L804.5,69.0 L847.5,59.0 L852.0,76.5 L846.0,95.5 L846.0,108.5 L864.0,141.5 L859.0,181.5 L875.0,219.5 L863.0,265.5 L847.5,288.0 L810.5,312.0 L792.0,328.5 L775.0,354.5 L748.5,382.0 L724.5,392.0 L705.5,392.0 L687.5,399.0 Z" tabindex="0" role="button" data-n="제주시" data-ok="1" aria-label="제주시 방문연수 가능"/>
+            <path class="rg cant" d="M828.5,369.0 L804.5,368.0 L783.0,355.5 L805.5,326.0 L848.5,297.0 L862.0,283.5 L870.0,267.5 L882.0,227.5 L881.0,211.5 L866.0,179.5 L872.0,152.5 L871.0,138.5 L853.0,105.5 L859.0,78.5 L856.0,54.5 L889.5,37.0 L913.5,30.0 L935.5,31.0 L958.5,43.0 L981.5,48.0 L1024.5,43.0 L1026.0,58.5 L1022.0,91.5 L1025.0,107.5 L1034.0,125.5 L1049.0,145.5 L1056.0,165.5 L1055.0,179.5 L1041.0,215.5 L1041.0,244.5 L1024.0,278.5 L1025.0,293.5 L1036.0,319.5 L1035.0,327.5 L1002.5,323.0 L972.5,324.0 L947.5,333.0 L923.5,351.0 L905.5,359.0 L888.5,359.0 L859.5,366.0 L828.5,369.0 Z" tabindex="0" role="button" data-n="조천읍" data-ok="0" aria-label="조천읍 방문연수 불가"/>
+            <path class="rg cant alt" d="M1051.5,329.0 L1043.0,328.5 L1043.0,317.5 L1033.0,294.5 L1031.0,279.5 L1048.0,247.5 L1048.0,217.5 L1062.0,181.5 L1063.0,160.5 L1055.0,140.5 L1036.0,113.5 L1031.0,99.5 L1032.0,41.5 L1034.5,39.0 L1066.5,27.0 L1113.5,26.0 L1128.5,30.0 L1163.5,49.0 L1217.5,51.0 L1230.0,62.5 L1232.0,82.5 L1238.0,97.5 L1263.5,127.0 L1276.5,134.0 L1312.5,138.0 L1327.0,149.5 L1333.0,173.5 L1349.0,195.5 L1348.0,204.5 L1335.0,233.5 L1334.5,253.0 L1314.5,255.0 L1296.5,265.0 L1281.5,269.0 L1247.5,269.0 L1225.5,273.0 L1174.5,297.0 L1118.5,298.0 L1100.5,301.0 L1086.5,308.0 L1068.5,323.0 L1051.5,329.0 Z" tabindex="0" role="button" data-n="구좌읍" data-ok="0" aria-label="구좌읍 방문연수 불가"/>
+            <path class="rg cant" d="M1449.5,263.0 L1440.5,263.0 L1415.5,250.0 L1407.0,242.5 L1404.0,234.5 L1405.0,223.5 L1417.0,205.5 L1422.0,191.5 L1433.5,182.0 L1470.5,193.0 L1477.0,198.5 L1481.0,208.5 L1480.0,216.5 L1470.5,231.0 L1457.0,230.5 L1457.0,225.5 L1464.5,225.0 L1464.5,222.0 L1450.0,221.5 L1450.5,213.0 L1462.5,214.0 L1463.5,210.0 L1446.0,210.5 L1446.0,223.5 L1452.5,225.0 L1453.0,230.5 L1441.0,232.5 L1466.0,234.5 L1457.0,257.5 L1449.5,263.0 Z" tabindex="0" role="button" data-n="우도" data-ok="0" aria-label="우도 방문연수 불가"/>
+            <path class="rg cant alt" d="M1221.5,530.0 L1217.0,529.5 L1215.0,518.5 L1206.0,508.5 L1201.0,491.5 L1187.5,471.0 L1135.0,447.5 L1144.0,429.5 L1149.0,406.5 L1167.0,377.5 L1174.0,359.5 L1173.0,335.5 L1161.0,306.5 L1186.5,301.0 L1228.5,280.0 L1252.5,276.0 L1289.5,275.0 L1317.5,261.0 L1337.5,261.0 L1345.5,273.0 L1364.5,282.0 L1371.0,292.5 L1369.0,305.5 L1356.0,331.5 L1365.0,366.5 L1362.0,372.5 L1337.0,395.5 L1321.0,435.5 L1307.5,448.0 L1274.5,466.0 L1239.0,513.5 L1221.5,530.0 Z" tabindex="0" role="button" data-n="성산읍" data-ok="0" aria-label="성산읍 방문연수 불가"/>
+            <path class="rg cant" d="M1078.5,621.0 L1075.0,620.5 L1075.0,605.5 L1069.0,593.5 L1044.0,572.5 L1039.0,562.5 L1040.0,548.5 L1049.0,528.5 L1050.0,509.5 L1037.0,481.5 L1019.0,456.5 L997.5,437.0 L980.5,427.0 L944.5,413.0 L909.0,365.5 L928.5,357.0 L947.5,342.0 L971.5,332.0 L996.5,330.0 L1025.5,336.0 L1052.5,337.0 L1072.5,330.0 L1101.5,309.0 L1149.5,307.0 L1164.0,332.5 L1167.0,356.5 L1160.0,374.5 L1142.0,404.5 L1138.0,423.5 L1127.0,442.5 L1127.0,449.5 L1143.5,461.0 L1183.0,476.5 L1194.0,494.5 L1201.0,513.5 L1210.0,525.5 L1210.0,536.5 L1194.0,552.5 L1184.0,588.5 L1168.5,606.0 L1146.5,613.0 L1094.5,616.0 L1078.5,621.0 Z" tabindex="0" role="button" data-n="표선면" data-ok="0" aria-label="표선면 방문연수 불가"/>
+            <path class="rg cant alt" d="M826.5,699.0 L824.0,698.5 L825.0,685.5 L820.0,671.5 L825.0,643.5 L823.0,630.5 L815.0,617.5 L791.0,597.5 L784.0,578.5 L786.0,557.5 L799.0,525.5 L797.0,505.5 L787.0,488.5 L754.0,454.5 L739.0,419.5 L723.0,399.5 L750.5,390.0 L775.5,366.0 L783.5,366.0 L798.5,374.0 L809.5,376.0 L847.5,375.0 L893.5,368.0 L912.0,381.5 L939.5,419.0 L992.5,443.0 L1024.0,475.5 L1035.0,492.5 L1043.0,512.5 L1042.0,526.5 L1032.0,549.5 L1032.0,565.5 L1042.0,581.5 L1065.0,600.5 L1069.0,612.5 L1067.0,625.5 L1038.5,651.0 L1016.5,660.0 L996.5,661.0 L947.5,656.0 L905.5,656.0 L879.5,660.0 L856.5,671.0 L826.5,699.0 Z" tabindex="0" role="button" data-n="남원읍" data-ok="0" aria-label="남원읍 방문연수 불가"/>
+            <path class="rg can" d="M752.5,723.0 L716.5,722.0 L658.5,710.0 L635.0,709.5 L653.0,671.5 L653.0,655.5 L643.0,629.5 L648.0,596.5 L637.0,570.5 L638.0,554.5 L648.0,528.5 L648.0,487.5 L657.0,464.5 L674.0,436.5 L679.0,408.5 L699.5,401.0 L709.5,401.0 L727.0,415.5 L749.0,460.5 L780.0,491.5 L790.0,507.5 L792.0,522.5 L778.0,558.5 L778.0,586.5 L785.0,600.5 L811.0,624.5 L817.0,637.5 L813.0,665.5 L818.0,686.5 L816.0,706.5 L791.5,717.0 L752.5,723.0 Z" tabindex="0" role="button" data-n="서귀포시" data-ok="1" aria-label="서귀포시 방문연수 가능"/>
+            <path class="rg can alt" d="M594.5,720.0 L569.5,720.0 L534.5,707.0 L497.5,704.0 L489.0,697.5 L475.5,679.0 L452.5,667.0 L432.5,666.0 L396.5,674.0 L376.5,674.0 L378.0,660.5 L389.0,629.5 L384.0,606.5 L385.0,594.5 L401.0,563.5 L406.0,517.5 L413.5,514.0 L427.5,524.0 L439.5,524.0 L446.0,518.5 L456.5,500.0 L475.5,494.0 L485.0,479.5 L489.0,459.5 L498.0,438.5 L515.5,418.0 L540.5,407.0 L581.5,410.0 L601.5,402.0 L624.5,407.0 L660.5,403.0 L671.0,407.5 L668.0,431.5 L650.0,461.5 L641.0,483.5 L640.0,531.5 L629.0,561.5 L631.0,576.5 L640.0,594.5 L636.0,630.5 L645.0,653.5 L645.0,673.5 L625.5,712.0 L594.5,720.0 Z" tabindex="0" role="button" data-n="중문" data-ok="1" aria-label="중문 방문연수 가능"/>
+            <path class="rg can" d="M269.5,674.0 L249.0,658.5 L226.0,621.5 L227.0,613.5 L248.0,568.5 L250.0,530.5 L243.0,501.5 L254.0,463.5 L272.5,456.0 L289.5,435.0 L296.5,432.0 L316.5,432.0 L344.5,411.0 L359.5,405.0 L388.5,411.0 L401.5,410.0 L417.5,404.0 L454.5,406.0 L463.5,408.0 L480.5,419.0 L498.5,423.0 L485.0,448.5 L477.0,479.5 L469.5,489.0 L452.5,494.0 L445.0,501.5 L442.0,511.5 L434.5,518.0 L415.5,507.0 L408.5,507.0 L401.0,512.5 L397.0,525.5 L394.0,562.5 L377.0,598.5 L382.0,621.5 L381.0,634.5 L367.0,671.5 L356.5,670.0 L333.5,659.0 L311.5,658.0 L287.5,664.0 L269.5,674.0 Z" tabindex="0" role="button" data-n="안덕면" data-ok="1" aria-label="안덕면 방문연수 가능"/>
+            <path class="rg can alt" d="M203.5,748.0 L188.5,745.0 L177.0,737.5 L124.0,659.5 L57.5,600.0 L37.0,574.5 L24.0,538.5 L30.0,510.5 L24.0,470.5 L31.5,452.0 L43.5,454.0 L70.5,451.0 L81.5,456.0 L94.0,470.5 L95.0,489.5 L99.0,501.5 L109.5,510.0 L121.5,509.0 L137.5,497.0 L160.5,499.0 L176.5,491.0 L208.5,490.0 L215.5,486.0 L232.5,466.0 L240.5,462.0 L246.0,463.5 L236.0,503.5 L243.0,531.5 L240.0,572.5 L221.0,609.5 L219.0,622.5 L222.0,631.5 L235.0,646.5 L241.0,659.5 L259.0,676.5 L260.0,681.5 L245.0,698.5 L229.0,735.5 L215.5,746.0 L203.5,748.0 Z" tabindex="0" role="button" data-n="대정읍" data-ok="1" aria-label="대정읍 방문연수 가능"/>
+          <text class="lbl can" data-n="한경면" x="145.1" y="431.5" text-anchor="middle">한경면</text>
+          <text class="lbl can" data-n="한림읍" x="267.1" y="341.2" text-anchor="middle">한림읍</text>
+          <text class="lbl can" data-n="애월읍" x="445.1" y="269.0" text-anchor="middle">애월읍</text>
+          <text class="lbl can" data-n="제주시" x="712.2" y="242.6" text-anchor="middle">제주시</text>
+          <text class="lbl cant" data-n="조천읍" x="960.9" y="217.8" text-anchor="middle">조천읍</text>
+          <text class="lbl cant" data-n="구좌읍" x="1169.3" y="180.4" text-anchor="middle">구좌읍</text>
+          <text class="lbl cant udo-t" data-n="우도" x="1425.8" y="232.7" text-anchor="middle">우도</text>
+          <text class="lbl cant" data-n="성산읍" x="1253.9" y="397.4" text-anchor="middle">성산읍</text>
+          <text class="lbl cant" data-n="표선면" x="1107.9" y="501.2" text-anchor="middle">표선면</text>
+          <text class="lbl cant" data-n="남원읍" x="910.3" y="538.1" text-anchor="middle">남원읍</text>
+          <text class="lbl can" data-n="서귀포시" x="710.4" y="569.0" text-anchor="middle">서귀포시</text>
+          <text class="lbl can" data-n="중문" x="533.6" y="578.0" text-anchor="middle">중문</text>
+          <text class="lbl can" data-n="안덕면" x="323.1" y="556.0" text-anchor="middle">안덕면</text>
+          <text class="lbl can" data-n="대정읍" x="145.9" y="593.2" text-anchor="middle">대정읍</text>
+        </svg>
+          <div class="tip" id="mapTip" role="status" aria-live="polite"></div>
+        </div>
+        <p class="map-hint">지도를 옆으로 밀어서 보실 수 있습니다</p>
+
+        <div class="mapnote">
+          <p class="deny-line"><b>방문이 어려운 지역</b><br>조천읍 · 구좌읍 · 성산읍 · 표선면 · 남원읍</p>
+          <p class="small">제주도 동부 지역은 이동 거리 때문에 방문연수가 어렵습니다. 그 외 제주시내와 서귀포시내 전지역은 찾아갑니다.<br>경계에 계시거나 판단이 어려우시면 전화로 확인해 주세요.</p>
+          <a class="btn btn-ghost btn-sm" href="tel:0647997780" target="_top">064-799-7780 문의</a>
+        </div>
+      </div>
+      <p class="note">※ 위 지도는 위치 이해를 돕기 위한 약도이며 실제 행정구역 경계와 다릅니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 준비물 ============================ -->
+<section class="soft" id="prepare">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">교육안내</div>
+      <h2 class="t-sect">준비물</h2>
+      <p class="lead">두 가지만 챙겨 주시면 됩니다.</p>
+    </div>
+    <div class="cards c2 rv">
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="11" r="2.2" stroke="currentColor" stroke-width="1.7"/><path d="M5.8 16.4c.5-1.5 1.8-2.3 3.2-2.3s2.7.8 3.2 2.3M14.5 10h4.2M14.5 13.4h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="t-card">운전면허증</h3>
+        <p>본인 확인과 접수에 필요합니다. 연수 당일 잊지 말고 챙겨 주세요.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3.5" width="16" height="17" rx="2.5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.8" stroke="currentColor" stroke-width="1.7"/><path d="M7 18c1-2.2 2.9-3.3 5-3.3s4 1.1 5 3.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="t-card">증명사진 1매</h3>
+        <p>예전에 찍어두신 사진도 괜찮습니다. 남아 있는 증명사진 한 장만 가져오시면 됩니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 시간표 ============================ -->
+<section id="curriculum">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">교육안내</div>
+      <h2 class="t-sect">시간표</h2>
+      <p class="lead">지금 어느 단계이신지에 따라 네 가지 과정 중에서 고르시면 됩니다.</p>
+    </div>
+
+    <div class="tabs rv" role="tablist" aria-label="교육 과정">
+      <button role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">입문반 10시간</button>
+      <button role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false">기본반 6시간</button>
+      <button role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false">심화반 6시간</button>
+      <button role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false">주차 맞춤반 4시간</button>
+    </div>
+
+    <div class="rv">
+      <div class="tabpanel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+        <p class="course-line">장내기능장 교육 <span class="arrow">→</span> 한적한 도로 <span class="arrow">→</span> 시내(혼잡) 도로 <span class="arrow">→</span> 간선·고속도로</p>
+        <div class="tbl-wrap">
+          <table>
+            <caption>입문반 · 총 10시간 — 운전대를 오래 놓으셨거나 처음 도로에 나가시는 분</caption>
+            <thead><tr><th scope="col">시간</th><th scope="col">교육 항목</th><th scope="col">교육 내용</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="num">1교시</th>
+                <td>차량의 기본 조작 및 주행교육<span class="place">장내기능교육장 내</span></td>
+                <td><ul>
+                  <li>출발 전 안전확인 — 안전띠·운전석 조정, 후사경 조정, 주차브레이크</li>
+                  <li>엔진 시동, 조향핸들·브레이크·액셀 페달 조작</li>
+                  <li>안전한 출발과 정지, 상황에 맞는 가속·제동, 교차로 좌우회전</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">2~3교시</th>
+                <td>기본 주행 능력 향상 교육<span class="place">차량 통행이 적은 한적한 도로</span></td>
+                <td><ul>
+                  <li>교통신호에 따른 주행, 정지선 준수, 횡단보도 보행자 보호</li>
+                  <li>차로변경 — 안전거리 확보, 방향지시등 조작</li>
+                  <li>교통약자·보호구역 운전 (이동장치·자전거·이륜차 주의, 어린이·노인보호구역)</li>
+                  <li>주차 및 정차 — 허용·금지 장소 확인, 문열림 사고 예방</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">4~7교시</th>
+                <td>주행 능력 향상 종합교육<span class="place">차량 통행이 많은 혼잡도로</span></td>
+                <td><ul>
+                  <li>교통 흐름에 따른 속도 선택, 안전거리 확보</li>
+                  <li>교차로 통행 — 비보호 좌회전, 우회전 내륜차, 좌회전 A필러 사각지대</li>
+                  <li>유턴 — 허용장소와 신호 확인, 회전 방법</li>
+                  <li>내비게이션으로 목적지까지 응용 주행</li>
+                  <li>주택가 통행 — 좁은 길·이면도로, 보이지 않는 위험 대비</li>
+                  <li>주차 — 직각·평행·대각선 응용 주차, 사각지대 시야 확보</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">8~10교시</th>
+                <td>고속주행 능력 향상 교육<span class="place">간선·고속도로 및 자동차전용도로</span></td>
+                <td><ul>
+                  <li>나들목 진·출입 — 가감속 방법, 도로 합류 요령</li>
+                  <li>고속주행 중 차로변경과 앞지르기, 차로별 주행, 속도별 안전거리</li>
+                  <li>요금소 통과 — 하이패스 차로, 일반 요금소 정차·지불·출발</li>
+                </ul></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tabpanel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+        <p class="course-line">한적한 도로 <span class="arrow">→</span> 시내(혼잡) 도로 <span class="arrow">→</span> 간선·고속도로</p>
+        <div class="tbl-wrap">
+          <table>
+            <caption>기본반 · 총 6시간 — 기본 조작은 되지만 도로에 나가기가 아직 부담스러운 분</caption>
+            <thead><tr><th scope="col">시간</th><th scope="col">교육 항목</th><th scope="col">교육 내용</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="num">1교시</th>
+                <td>기본 주행 능력 점검 교육<span class="place">차량 통행이 적은 한적한 도로</span></td>
+                <td><ul>
+                  <li>차로변경 — 안전거리 확보, 교통흐름에 맞는 방향지시등 조작</li>
+                  <li>교통약자·보호구역 운전, 돌발상황 대처</li>
+                  <li>주차 및 정차 — 허용·금지 장소, 문열림 사고 예방</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">2~4교시</th>
+                <td>주행 능력 심화 교육<span class="place">차량 통행이 많은 혼잡도로</span></td>
+                <td><ul>
+                  <li>교통 흐름에 따른 주행, 가감속과 안전거리 확보</li>
+                  <li>교차로·유턴 통행 — 비보호 좌회전, A필러 사각지대, 유턴 허용장소 식별</li>
+                  <li>주택가 통행과 주차 — 좁은 길·이면도로, 직각·평행·대각선 주차</li>
+                  <li>내비게이션으로 목적지까지 응용 주행</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">5~6교시</th>
+                <td>고속주행 능력 향상 교육<span class="place">간선·고속도로 및 자동차전용도로</span></td>
+                <td><ul>
+                  <li>나들목 진·출입, 도로 합류 요령</li>
+                  <li>차로변경과 앞지르기, 속도별 안전거리 확보</li>
+                  <li>요금소 통과 — 하이패스 및 일반 요금소</li>
+                </ul></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tabpanel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+        <p class="course-line">한적한 도로 <span class="arrow">→</span> 시내(혼잡) 도로 <span class="arrow">→</span> 간선·고속도로 <span class="arrow">·</span> 주간/야간 선택 가능</p>
+        <div class="tbl-wrap">
+          <table>
+            <caption>심화반 · 총 6시간 — 운전은 하시지만 특정 상황이 계속 어려운 분 (주간·야간 선택 가능)</caption>
+            <thead><tr><th scope="col">시간</th><th scope="col">교육 항목</th><th scope="col">교육 내용</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="num">1교시</th>
+                <td>기본 주행 능력 점검 교육<span class="place">한적한 도로 · 주/야간 선택</span></td>
+                <td><ul>
+                  <li>교통약자·보호구역 운전, 돌발상황 대처</li>
+                  <li>주택가 통행과 주차 — 좁은 길·이면도로, 직각·평행·대각선 주차</li>
+                  <li>주차 및 정차 — 허용·금지 장소, 문열림 사고 예방</li>
+                  <li>수준에 따라 한적한 도로 교육은 생략할 수 있습니다</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">2~4교시</th>
+                <td>주행 능력 심화 교육<span class="place">혼잡도로 · 주/야간 선택</span></td>
+                <td><ul>
+                  <li>내비게이션으로 목적지까지 응용 주행</li>
+                  <li>주차 공간 판단, 직각·평행·대각선 응용 주차, 주차램프 이동 요령</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">5~6교시</th>
+                <td>고속주행 능력 향상 교육<span class="place">간선·고속도로 · 주/야간 선택</span></td>
+                <td><ul>
+                  <li>나들목 진·출입, 도로 합류 요령</li>
+                  <li>차로변경과 앞지르기, 속도별 안전거리 확보</li>
+                  <li>요금소 통과 — 하이패스 및 일반 요금소</li>
+                </ul></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tabpanel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+        <p class="course-line">주차 감각 <span class="arrow">→</span> 기초 주차 <span class="arrow">→</span> 주차장 실습 <span class="arrow">→</span> 경사로 주차</p>
+        <div class="tbl-wrap">
+          <table>
+            <caption>주차 맞춤반 · 총 4시간 — 주행은 되는데 주차만 유독 어려우신 분</caption>
+            <thead><tr><th scope="col">시간</th><th scope="col">교육 항목</th><th scope="col">교육 내용</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="num">1~2교시</th>
+                <td>기본 주차 교육</td>
+                <td><ul>
+                  <li>주차 감각 및 기초 조작 — 주차 가능 공간 판단, 후사경 조정으로 시야 확보</li>
+                  <li>차량 폭·길이 감각 익히기, 핸들 조작과 조향 감각</li>
+                  <li>직각·평행 주차 반복 숙달</li>
+                  <li>대각선 주차, 전면 주차 등 응용 주차 반복 숙달</li>
+                </ul></td>
+              </tr>
+              <tr>
+                <th scope="row" class="num">3~4교시</th>
+                <td>응용 주차 교육</td>
+                <td><ul>
+                  <li>지상·지하 주차장 이용 — 진·출입 요령, 통로 주행</li>
+                  <li>주차장에서 실제 주차 실습</li>
+                  <li>도로 여건에 맞는 주차 — 오르막길·내리막길 주차</li>
+                </ul></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="note">※ 교육 내용은 도로연수교육 교육과정표를 따릅니다. 교육생 수준에 따라 일부 항목은 생략하거나 더 반복할 수 있습니다.</p>
+    </div>
+
+    <div class="rv" style="margin-top:72px">
+      <h3 class="t-sub" style="margin-bottom:24px">일일 교육시간</h3>
+      <div class="tbl-wrap">
+        <table>
+          <caption>매일 06:00 ~ 20:00 운영 · 교시별 배정은 예약 순</caption>
+          <thead><tr><th scope="col">교시</th><th scope="col">시간</th><th scope="col">교시</th><th scope="col">시간</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1교시</th><td class="num">06:00 ~ 07:00</td><th scope="row">8교시</th><td class="num">13:00 ~ 14:00</td></tr>
+            <tr><th scope="row">2교시</th><td class="num">07:00 ~ 08:00</td><th scope="row">9교시</th><td class="num">14:00 ~ 15:00</td></tr>
+            <tr><th scope="row">3교시</th><td class="num">08:00 ~ 09:00</td><th scope="row">10교시</th><td class="num">15:00 ~ 16:00</td></tr>
+            <tr><th scope="row">4교시</th><td class="num">09:00 ~ 10:00</td><th scope="row">11교시</th><td class="num">16:00 ~ 17:00</td></tr>
+            <tr><th scope="row">5교시</th><td class="num">10:00 ~ 11:00</td><th scope="row">12교시</th><td class="num">17:00 ~ 18:00</td></tr>
+            <tr><th scope="row">6교시</th><td class="num">11:00 ~ 12:00</td><th scope="row">13교시</th><td class="num">18:00 ~ 19:00</td></tr>
+            <tr><th scope="row">7교시</th><td class="num">12:00 ~ 13:00</td><th scope="row">14교시</th><td class="num">19:00 ~ 20:00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 약속한 장소로 찾아가서 시작합니다. 원하시는 시간대를 상담 시 알려 주세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 수강료 ============================ -->
+<section class="soft" id="tuition">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">교육안내</div>
+      <h2 class="t-sect">교육 수강료</h2>
+      <p class="lead">복잡한 계산 없습니다. 어떤 과정이든 시간당 하나의 금액입니다.</p>
+    </div>
+
+    <!-- TODO: 금액 변동 시 아래 숫자만 수정하세요 -->
+    <div class="onefee rv">
+      <div class="onefee-main">
+        <p class="onefee-k">모든 과정 시간당</p>
+        <p class="onefee-v"><b>65,000</b><span>원</span></p>
+        <p class="onefee-tax">부가가치세 10% 별도</p>
+      </div>
+      <ul class="onefee-list">
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>입문반 · 기본반 · 심화반 · 주차 맞춤반 모두 같은 단가</li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>제주시내 · 서귀포시내 전지역 방문연수</li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>1:1 맞춤교육 · 야간반 · 주말반</li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>시간이 부족하면 시간 단위로 추가 가능</li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>제주 지역화폐 탐나는전 결제 가능</li>
+      </ul>
+      <a class="btn btn-primary btn-full" href="#apply">무료 상담 신청하기</a>
+    </div>
+
+    <div class="rv" style="margin-top:56px">
+      <h3 class="t-sub" style="margin-bottom:24px">과정별 교육시간</h3>
+      <div class="tbl-wrap">
+        <table style="min-width:520px">
+          <thead><tr><th scope="col">과정</th><th scope="col">교육시간</th><th scope="col">이런 분께</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">입문반</th><td class="num">10시간</td><td>운전대를 오래 놓으셨거나 처음 도로에 나가시는 분</td></tr>
+            <tr><th scope="row">기본반</th><td class="num">6시간</td><td>조작은 되지만 도로가 아직 부담스러운 분</td></tr>
+            <tr><th scope="row">심화반</th><td class="num">6시간</td><td>특정 상황만 계속 어려우신 분 · 야간 선택 가능</td></tr>
+            <tr><th scope="row">주차 맞춤반</th><td class="num">4시간</td><td>주행은 되는데 주차만 어려우신 분</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">※ 모든 과정 시간당 65,000원이며, 부가가치세 10%가 별도로 징수됩니다.<br>※ 최종 금액은 상담 시 확인해 주세요.</p>
+    </div>
+
+    <div class="rv hourly" id="hourly" style="margin-top:56px">
+      <div class="hourly-body">
+        <div class="eyebrow">운전면허시험장 응시 준비</div>
+        <h3 class="t-sub">장내기능 · 도로주행 시간제 연습</h3>
+        <p>운전전문학원의 취득 비용이 부담스러워 <b>운전면허시험장에서 직접 장내기능·도로주행 시험에 응시</b>하시려는 분은, 필요한 만큼만 시간 단위로 연습하실 수 있습니다.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>장내기능 · 도로주행 모두 연습 가능</li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>1시간 단위로 필요한 만큼만 신청</li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>경력 20년 이상 전문강사가 시험 요령까지 안내</li>
+        </ul>
+        <a class="btn btn-primary" href="#apply">시간제 연습 상담하기</a>
+      </div>
+      <div class="hourly-fee">
+        <p class="k">시간당</p>
+        <p class="v"><b>65,000</b><span>원</span></p>
+        <p class="t">부가가치세 10% 별도</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 인사말 ============================ -->
+<section id="greeting">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">학원소개</div>
+      <h2 class="t-sect">인사말</h2>
+    </div>
+    <div class="greet rv">
+      <!-- TODO: 원장님 사진 → images/director.jpg -->
+      <div class="ph" data-ph="원장 사진&#10;images/director.jpg 로 교체하세요">
+        <img src="images/director.jpg" alt="경일자동차운전학원 원장 문향인">
+      </div>
+      <div class="body">
+        <p class="greet-lead">안전운전!</p>
+        <p>친절과 믿음과 신뢰로 최선을 다하는 경일자동차운전학원을 찾아주신 여러분께 진심으로 감사드립니다. 저희 학원은 <b style="color:var(--ink)">도로연수 교육을 전문으로</b> 하고 있습니다.</p>
+        <p>상담 후 수강예약을 하시면 운전학원 강사가 수강생이 계신 곳으로 찾아가는 <b style="color:var(--ink)">‘찾아가는 도로연수’(방문운전연수)</b>를 전문으로 하고 있습니다.</p>
+        <p>또한 운전전문학원 취득 비용이 부담스러운 분들이 운전면허시험장에서 장내기능과 도로주행 시험에 응시하려는 경우, 학원에서 <b style="color:var(--ink)">시간제 연습</b>이 가능합니다.</p>
+        <p>궁금한 사항은 언제든지 문의 주시면 친절하게 상담해 드립니다.</p>
+        <p>장롱면허 탈출과 여러분의 안전운전을 기원합니다. 감사합니다.</p>
+        <p class="sign">경일자동차운전학원 원장 <b>문향인</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 오시는 길 ============================ -->
+<section class="soft" id="location">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">학원소개</div>
+      <h2 class="t-sect">오시는 길</h2>
+      <p class="lead">연수는 저희가 찾아갑니다. 상담이나 방문은 언제든 환영합니다.</p>
+    </div>
+    <div class="loc rv">
+      <!-- 지도: 확대·이동 가능. 카카오맵/네이버지도 '지도 퍼가기' 코드를 받으시면 아래 iframe 을 그 코드로 바꾸시면 됩니다. -->
+      <div class="locmap">
+        <div class="map-fallback" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+          <b>경일자동차운전학원</b>
+          <span>제주특별자치도 서귀포시 대정읍 암반수마농로 21</span>
+        </div>
+        <iframe
+          src="https://www.google.com/maps?q=33.2316790,126.2409694&amp;hl=ko&amp;z=16&amp;output=embed"
+          title="경일자동차운전학원 위치 지도"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+        <a class="map-open" href="https://map.naver.com/p/entry/place/17025735?placePath=%2Fhome&amp;searchType=place&amp;lng=126.2409694&amp;lat=33.2316790&amp;c=15.00,0,0,0,dh" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h5.2l5.4 8.1V4H20v16h-5.2L9.4 11.9V20H4V4Z"/></svg>
+          네이버지도에서 크게 보기
+        </a>
+      </div>
+      <div class="info">
+        <div class="row">
+          <div class="k">주소</div>
+          <div class="v">제주특별자치도 서귀포시 대정읍<br>암반수마농로 21</div>
+        </div>
+        <div class="row">
+          <div class="k">문의전화</div>
+          <div class="v"><a href="tel:0647997780" target="_top">064-799-7780</a><br><a href="tel:01026955684" target="_top">010-2695-5684</a></div>
+        </div>
+        <div class="row">
+          <div class="k">영업시간</div>
+          <div class="v">매일 06:00 ~ 20:00<br><span class="small">공휴일 운영 여부는 전화로 문의해 주세요.</span></div>
+        </div>
+        <div class="row">
+          <div class="k">찾아가는 연수</div>
+          <div class="v">약속한 장소로 강사가 방문<br><span class="small">제주시내 및 서귀포시내 전지역으로 찾아갑니다. 지역과 시간은 상담 시 조율해 드립니다.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 공지사항 ============================ -->
+<section id="notice">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">커뮤니티</div>
+      <h2 class="t-sect">공지사항</h2>
+    </div>
+    <!-- TODO: 아래 8건은 예시입니다. 실제 공지로 교체하세요. -->
+    <div class="notice rv">
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no"><span class="tag">공지</span></span><span class="nt-title">제주 전역 방문 연수 운영 안내</span><span class="nt-meta"><span class="num">2026.08.20</span><span class="num">412</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">제주시와 서귀포시 전역으로 찾아가는 연수를 진행하고 있습니다. 지역에 따라 일정 조정이 필요할 수 있으니 전화로 문의해 주세요.</div>
+      </div>
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no"><span class="tag">공지</span></span><span class="nt-title">주차 맞춤반(4시간) 신설 안내</span><span class="nt-meta"><span class="num">2026.08.11</span><span class="num">287</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">주차만 집중적으로 연습하고 싶다는 요청이 많아 4시간 맞춤 과정을 새로 운영합니다. 지상·지하 주차장 실습과 경사로 주차까지 포함됩니다.</div>
+      </div>
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no num">6</span><span class="nt-title">추석 연휴 기간 운영 안내</span><span class="nt-meta"><span class="num">2026.08.05</span><span class="num">531</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">연휴 기간에도 예약제로 연수를 진행합니다. 예약하신 분들께는 개별 연락드립니다.</div>
+      </div>
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no num">5</span><span class="nt-title">심화반 야간 교육 확대 운영</span><span class="nt-meta"><span class="num">2026.07.28</span><span class="num">198</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">야간 주행이 어렵다는 요청이 많아 심화반 야간 교육 정원을 확대했습니다. 예약은 선착순입니다.</div>
+      </div>
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no num">4</span><span class="nt-title">탐나는전(제주 지역화폐) 결제 가능</span><span class="nt-meta"><span class="num">2026.07.15</span><span class="num">645</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">탐나는전 가맹점으로 등록되어 지역화폐 결제가 가능합니다.</div>
+      </div>
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no num">3</span><span class="nt-title">이른 아침(06:00) 연수 예약 안내</span><span class="nt-meta"><span class="num">2026.06.30</span><span class="num">372</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">출근 전 시간대를 찾으시는 분들을 위해 06:00 1교시부터 예약을 받고 있습니다.</div>
+      </div>
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no num">2</span><span class="nt-title">연수 차량 정기 점검 완료</span><span class="nt-meta"><span class="num">2026.06.12</span><span class="num">156</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">연수 차량 전 차량의 정기 점검을 마쳤습니다. 안전한 환경에서 교육받으실 수 있습니다.</div>
+      </div>
+      <div class="nt">
+        <button class="nt-head" aria-expanded="false"><span class="nt-no num">1</span><span class="nt-title">홈페이지를 새롭게 단장했습니다</span><span class="nt-meta"><span class="num">2026.06.01</span><span class="num">820</span></span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nt-body">모바일에서도 편하게 보실 수 있도록 홈페이지를 새로 만들었습니다. 온라인 상담 신청도 가능합니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ Q&A ============================ -->
+<section class="soft" id="qna">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">커뮤니티</div>
+      <h2 class="t-sect">자주 묻는 질문</h2>
+    </div>
+    <div class="faq rv">
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">정말 집 앞까지 와 주시나요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">네, 찾아갑니다. 약속한 장소로 강사가 차를 가지고 갑니다. 댁 앞, 직장 앞, 자주 다니시는 길 어디든 좋습니다. 상담하실 때 방문 희망 지역만 알려 주세요.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">제주시에 사는데 서귀포까지 가야 하나요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">아니요. 저희가 제주시로 갑니다. 노형동, 연동, 이도동 등 제주시 전역으로 찾아가고 있습니다. 학원 주소는 서귀포시 대정읍이지만 연수 장소는 손님이 계신 곳입니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">저는 어떤 과정을 들어야 하나요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">상담을 통해 정해 드립니다. 지금 운전 경험이 어느 정도인지, 어떤 부분이 어려우신지 몇 가지만 여쭤보면 바로 안내해 드릴 수 있습니다. 보통은 3시간 정도면 충분하신 분들이 많고, 오래 쉬셨거나 처음 도로에 나가시는 경우에는 시간을 조금 더 잡습니다. 시간 단위로 추가하실 수 있으니 처음부터 길게 잡지 않으셔도 됩니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">운전대를 10년 넘게 놓았는데 괜찮을까요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">그런 분들이 가장 많이 오십니다. 입문반은 장내기능교육장에서 안전띠와 페달 감각부터 다시 시작합니다. 도로에는 준비가 되었을 때 나갑니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">주차만 배우고 싶은데 가능한가요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">주차 맞춤반 4시간 과정이 있습니다. 차량 폭과 길이 감각부터 직각·평행·대각선 주차, 지상·지하 주차장 실습, 오르막·내리막 주차까지 주차만 집중적으로 합니다. 평소 주차하시는 그 주차장으로 찾아가서 연습하기도 합니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">밤 운전이 특히 무서운데 야간 연수도 되나요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">심화반은 전 교시를 주간과 야간 중에서 선택하실 수 있습니다. 야간 시야 확보와 조명이 부족한 도로 주행을 실제 밤 시간대에 연습합니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">운전면허시험장에서 직접 시험을 보려는데, 연습만 할 수 있나요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">가능합니다. 전문학원 취득 비용이 부담스러워 운전면허시험장에서 직접 응시하시는 분들을 위해 장내기능과 도로주행을 <a href="#hourly" style="color:var(--brand-deep);text-decoration:underline">시간제로 연습</a>하실 수 있습니다. 1시간 단위로 필요한 만큼만 신청하시면 되고, 시간당 65,000원(부가세 별도)입니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">준비물이 뭔가요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">운전면허증과 증명사진 1매만 챙겨 주시면 됩니다. 증명사진은 예전에 찍어두신 것도 괜찮습니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">시간이 부족하면 추가로 더 받을 수 있나요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">가능합니다. 시간당 65,000원(부가세 별도) 기준으로 필요한 만큼 추가하실 수 있습니다. 반대로 예상보다 빨리 익숙해지시면 남은 시간을 다른 항목에 쓰기도 합니다.</div>
+      </div>
+      <div class="fq">
+        <button class="fq-head" aria-expanded="false"><span class="fq-q" aria-hidden="true">Q</span><span class="fq-t">결제는 어떻게 하나요?</span><svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4.5L6 8.5L10 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="fq-body">현장 결제와 계좌이체가 가능하며, 제주 지역화폐 탐나는전 가맹점이라 지역화폐로도 결제하실 수 있습니다. 표시된 금액에는 부가가치세 10%가 별도로 붙습니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 문의하기 ============================ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">커뮤니티</div>
+      <h2 class="t-sect">문의하기</h2>
+      <p class="lead">궁금한 점을 남겨 주시면 확인 후 연락드리겠습니다.</p>
+    </div>
+
+    <div class="contact rv">
+      <div class="ci">
+        <div class="row">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+          <div><div class="k"><a href="tel:0647997780" target="_top">064-799-7780</a></div><div class="v">전화 상담 · 매일 06:00~20:00<br><a href="tel:01026955684" target="_top">010-2695-5684</a></div></div>
+        </div>
+        <div class="row">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.6c-4.9 0-8.9 3.1-8.9 6.9 0 2.4 1.6 4.6 4.1 5.8-.2.7-.7 2.5-.8 2.9-.1.5.2.5.4.4.2-.1 2.6-1.8 3.7-2.5.5.1 1 .1 1.5.1 4.9 0 8.9-3.1 8.9-6.9S16.9 3.6 12 3.6Z"/></svg></div>
+          <div><div class="k">카카오채널</div><div class="v">채널 추가 후 실시간 상담</div></div>
+        </div>
+        <div class="row">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h5.2l5.4 8.1V4H20v16h-5.2L9.4 11.9V20H4V4Z"/></svg></div>
+          <div><div class="k"><a href="https://map.naver.com/p/entry/place/17025735" target="_blank" rel="noopener">네이버 플레이스</a></div><div class="v">위치·후기 확인 후 톡톡 문의</div></div>
+        </div>
+        <div class="row">
+          <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg></div>
+          <div><div class="k">방문 상담</div><div class="v">서귀포시 대정읍 암반수마농로 21</div></div>
+        </div>
+      </div>
+
+      <div class="cform">
+        <form id="fullForm" novalidate>
+          <input type="hidden" name="신청경로" value="문의하기">
+          <div class="form-body">
+            <div class="two">
+              <div class="field" data-f>
+                <label for="c-name">이름<span class="req">*</span></label>
+                <input type="text" id="c-name" name="이름" autocomplete="name" placeholder="홍길동" required>
+                <span class="msg">이름을 입력해 주세요.</span>
+              </div>
+              <div class="field" data-f>
+                <label for="c-tel">연락처<span class="req">*</span></label>
+                <input type="tel" id="c-tel" name="연락처" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" required>
+                <span class="msg">연락 가능한 번호를 입력해 주세요.</span>
+              </div>
+            </div>
+            <div class="field" data-f>
+              <label for="c-area">방문 희망 지역<span class="req">*</span></label>
+              <input type="text" id="c-area" name="방문희망지역" placeholder="예) 제주시 노형동" required>
+              <span class="hint">동/읍/면까지만 적어 주셔도 됩니다. 예) 제주시 노형동</span>
+              <span class="msg">방문 희망 지역을 입력해 주세요.</span>
+            </div>
+            <div class="field" data-f>
+              <label for="c-email">이메일</label>
+              <input type="email" id="c-email" name="이메일" autocomplete="email" placeholder="example@email.com">
+              <span class="msg">이메일 형식을 확인해 주세요.</span>
+            </div>
+            <div class="field" data-f>
+              <label for="c-cat">문의유형<span class="req">*</span></label>
+              <select id="c-cat" name="문의유형" required>
+                <option value="">선택</option>
+                <option>과정 · 수강료 문의</option>
+                <option>방문 지역 문의</option>
+                <option>예약 · 일정 변경</option>
+                <option>추가 시간 문의</option>
+                <option>결제 · 환불</option>
+                <option>기타</option>
+              </select>
+              <span class="msg">문의유형을 선택해 주세요.</span>
+            </div>
+            <div class="field" data-f>
+              <label for="c-msg">문의내용<span class="req">*</span></label>
+              <textarea id="c-msg" name="문의내용" placeholder="지금 운전 경험과 어려우신 부분을 적어 주시면 더 정확히 안내해 드릴 수 있습니다." required></textarea>
+              <span class="msg">문의내용을 입력해 주세요.</span>
+            </div>
+            <div class="agree" data-agree>
+              <input type="checkbox" id="c-agree" required>
+              <label for="c-agree">문의 응대를 위한 <a href="#privacy">개인정보 수집·이용</a>에 동의합니다.</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">문의 보내기</button>
+            <p class="send-err" data-err>전송에 실패했습니다. 번거로우시겠지만 <a href="tel:0647997780" target="_top">064-799-7780</a>으로 전화 주세요.</p>
+          </div>
+          <div class="ok" data-ok role="status" aria-live="polite">
+            <div class="circle" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>문의가 접수되었습니다</h3>
+            <p class="small">확인 후 남겨주신 연락처로 회신드리겠습니다.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 포토갤러리 ============================ -->
+<section class="soft" id="gallery">
+  <div class="wrap">
+    <div class="sect-head rv">
+      <div class="eyebrow">커뮤니티</div>
+      <h2 class="t-sect">포토갤러리</h2>
+      <p class="lead">사진 파일을 images 폴더에 넣고 파일명만 맞춰 주시면 그대로 표시됩니다.</p>
+    </div>
+    <div class="filters rv" role="group" aria-label="갤러리 카테고리">
+      <button aria-pressed="true" data-cat="all">전체</button>
+      <button aria-pressed="false" data-cat="facility">학원시설</button>
+      <button aria-pressed="false" data-cat="car">연수차량</button>
+      <button aria-pressed="false" data-cat="lesson">연수 현장</button>
+      <button aria-pressed="false" data-cat="event">행사</button>
+    </div>
+    <!-- TODO: images/gallery-1.jpg ~ gallery-9.jpg 를 실제 사진으로 채우세요 -->
+    <div class="gal rv" id="gal">
+      <button class="gitem" data-cat="facility" data-cap="학원 전경">
+        <span class="ph r45" data-ph="학원 전경&#10;images/gallery-1.jpg"><img src="images/gallery-1.jpg" alt="학원 전경"></span>
+        <span class="cap">학원 전경</span>
+      </button>
+      <button class="gitem" data-cat="car" data-cap="연수 차량">
+        <span class="ph r43" data-ph="연수 차량&#10;images/gallery-2.jpg"><img src="images/gallery-2.jpg" alt="연수 차량"></span>
+        <span class="cap">연수 차량</span>
+      </button>
+      <button class="gitem" data-cat="lesson" data-cap="도로연수 현장">
+        <span class="ph r11" data-ph="도로연수 현장&#10;images/gallery-3.jpg"><img src="images/gallery-3.jpg" alt="도로연수 현장"></span>
+        <span class="cap">도로연수 현장</span>
+      </button>
+      <button class="gitem" data-cat="facility" data-cap="장내기능교육장">
+        <span class="ph r34" data-ph="장내기능교육장&#10;images/gallery-4.jpg"><img src="images/gallery-4.jpg" alt="장내기능교육장"></span>
+        <span class="cap">장내기능교육장</span>
+      </button>
+      <button class="gitem" data-cat="lesson" data-cap="주차 연습">
+        <span class="ph r43" data-ph="주차 연습&#10;images/gallery-5.jpg"><img src="images/gallery-5.jpg" alt="주차 연습"></span>
+        <span class="cap">주차 연습</span>
+      </button>
+      <button class="gitem" data-cat="facility" data-cap="상담실">
+        <span class="ph r11" data-ph="상담실&#10;images/gallery-6.jpg"><img src="images/gallery-6.jpg" alt="상담실"></span>
+        <span class="cap">상담실</span>
+      </button>
+      <button class="gitem" data-cat="car" data-cap="차량 내부">
+        <span class="ph r11" data-ph="차량 내부&#10;images/gallery-7.jpg"><img src="images/gallery-7.jpg" alt="차량 내부"></span>
+        <span class="cap">차량 내부</span>
+      </button>
+      <button class="gitem" data-cat="lesson" data-cap="야간 주행 연수">
+        <span class="ph r43" data-ph="야간 주행 연수&#10;images/gallery-8.jpg"><img src="images/gallery-8.jpg" alt="야간 주행 연수"></span>
+        <span class="cap">야간 주행 연수</span>
+      </button>
+      <button class="gitem" data-cat="event" data-cap="지역 행사">
+        <span class="ph r34" data-ph="지역 행사&#10;images/gallery-9.jpg"><img src="images/gallery-9.jpg" alt="지역 행사"></span>
+        <span class="cap">지역 행사</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ LIGHTBOX ============================ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <button class="lb-close" id="lbClose" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <button class="lb-prev" id="lbPrev" aria-label="이전 사진"><svg viewBox="0 0 24 24" fill="none"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="lb-next" id="lbNext" aria-label="다음 사진"><svg viewBox="0 0 24 24" fill="none"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <div class="lb-inner">
+    <div class="lb-stage" id="lbStage"></div>
+    <p class="lb-cap" id="lbCap"></p>
+  </div>
+</div>
+
+<!-- ============================ 전화 안내 시트 ============================ -->
+<div class="callwrap" id="callWrap" role="dialog" aria-modal="true" aria-labelledby="callNum">
+  <div class="callbox">
+    <div class="ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </div>
+    <div class="num" id="callNum">064-799-7780</div>
+    <p class="why">지금 보고 계신 미리보기 화면에서는 전화 연결이 막혀 있습니다.<br>번호를 복사해서 걸어 주세요.</p>
+    <div class="acts2">
+      <button class="btn btn-primary" id="callCopy">번호 복사하기</button>
+      <a class="btn btn-ghost" id="callTry" href="tel:0647997780" target="_top">그래도 전화 걸어보기</a>
+    </div>
+    <p class="copied" id="callCopied">복사되었습니다</p>
+    <button class="close" id="callClose">닫기</button>
+  </div>
+</div>
+
+<!-- ============================ FLOATING ============================ -->
+<div class="fab-wrap" id="fabWrap">
+  <div class="fab-list" id="fabList" aria-hidden="true">
+    <a class="fab-item" href="https://naver.me/xDYafxCb" target="_blank" rel="noopener"><span class="ic ic-drive"><svg viewBox="0 0 24 24" fill="none"><path d="M4 16.5h16M6.5 16.5v2.2M17.5 16.5v2.2M5 16.5l1.7-6.2A2 2 0 0 1 8.6 8.8h6.8a2 2 0 0 1 1.9 1.5l1.7 6.2M7.5 13h9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>운전결심</a>
+    <a class="fab-item" href="https://map.naver.com/p/entry/place/17025735" target="_blank" rel="noopener"><span class="ic ic-naver"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h5.2l5.4 8.1V4H20v16h-5.2L9.4 11.9V20H4V4Z"/></svg></span>네이버 톡톡</a>
+    <!-- TODO: 카카오채널 실제 링크 -->
+    <a class="fab-item" href="#" target="_blank" rel="noopener"><span class="ic ic-kakao"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.6c-4.9 0-8.9 3.1-8.9 6.9 0 2.4 1.6 4.6 4.1 5.8-.2.7-.7 2.5-.8 2.9-.1.5.2.5.4.4.2-.1 2.6-1.8 3.7-2.5.5.1 1 .1 1.5.1 4.9 0 8.9-3.1 8.9-6.9S16.9 3.6 12 3.6Z"/></svg></span>카카오채널</a>
+    <a class="fab-item" href="tel:0647997780" target="_top"><span class="ic ic-tel"><svg viewBox="0 0 24 24" fill="none"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></span>064-799-7780</a>
+  </div>
+  <button class="fab" id="fab" aria-expanded="false" aria-controls="fabList" aria-label="상담 채널 열기">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 5.5h15v11h-9l-4 3.5v-3.5h-2z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+    <span class="lbl">상담</span>
+  </button>
+</div>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div class="ftr-brand">
+        <div class="logo">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 16.5h16M6.5 16.5v2.2M17.5 16.5v2.2M5 16.5l1.7-6.2A2 2 0 0 1 8.6 8.8h6.8a2 2 0 0 1 1.9 1.5l1.7 6.2M7.5 13h9" stroke="#1A1A1A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="logo-txt">
+            <span class="logo-main">경일자동차운전학원</span>
+            <span class="sub">찾아가는 운전연수</span>
+          </span>
+        </div>
+        <div class="ftr-info">
+          <div>제주특별자치도 서귀포시 대정읍 암반수마농로 21</div>
+          <div>대표 <b>문향인</b> · 사업자등록번호 <b>205-04-72674</b></div>
+          <div>통신판매업신고 <b>제2023-제주대정-042호</b></div>
+          <div><b>경찰청 지정 제21007호</b> · 자동차운전학원 등록 제7호</div>
+          <div>문의전화 <b>064-799-7780</b> · <b>010-2695-5684</b></div>
+          <div>영업시간 매일 06:00 ~ 20:00</div>
+        </div>
+      </div>
+
+      <div>
+        <h4>학원소개</h4>
+        <ul>
+          <li><a href="#greeting">인사말</a></li>
+          <li><a href="#location">오시는 길</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>교육안내</h4>
+        <ul>
+          <li><a href="#visit">찾아가는 운전연수</a></li>
+          <li><a href="#prepare">준비물</a></li>
+          <li><a href="#curriculum">시간표</a></li>
+          <li><a href="#tuition">교육 수강료</a></li>
+          <li><a href="#hourly">시간제 연습</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>커뮤니티</h4>
+        <ul>
+          <li><a href="#notice">공지사항</a></li>
+          <li><a href="#qna">Q&amp;A</a></li>
+          <li><a href="#contact">문의하기</a></li>
+          <li><a href="#gallery">포토갤러리</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ftr-bot">
+      <div class="links">
+        <!-- TODO: 개인정보처리방침 · 이용약관 페이지 연결 -->
+        <a id="privacy" href="#">개인정보처리방침</a>
+        <a href="#">이용약관</a>
+      </div>
+      <div class="cp">© 2026 경일자동차운전학원. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* =====================================================================
+     ★★★ 상담 신청 알림 설정 — 여기 한 줄만 고치시면 됩니다 ★★★
+
+     지금은 신청 내용이 아무 데도 가지 않습니다(화면에 '접수되었습니다'만 표시).
+     실제로 받으시려면:
+
+       1) https://web3forms.com 접속
+       2) 받으실 이메일 주소를 입력하고 "Create Access Key" 클릭
+       3) 메일로 온 Access Key 를 아래 따옴표 안에 붙여넣기
+
+     이렇게만 하면 신청이 들어올 때마다 그 이메일로 즉시 메일이 옵니다.
+     휴대폰 메일 앱 알림을 켜두시면 폰에서 바로 확인하실 수 있습니다.
+     (문자·카카오톡으로 받는 방법은 따로 안내드립니다)
+     ===================================================================== */
+  var ACCESS_KEY = 'YOUR-ACCESS-KEY-HERE';
+  var FORM_API   = 'https://api.web3forms.com/submit';
+
+  /* ---------------------------------------------------------------------
+     ★ 문자(SMS) 알림 — 신청이 들어오면 사장님 휴대폰으로 문자가 옵니다.
+       'SMS-설정방법.md' 파일의 안내대로 구글 앱스스크립트를 배포한 뒤,
+       발급받은 주소(https://script.google.com/macros/s/....../exec)를
+       아래 따옴표 안에 붙여넣으세요. 비워두면 문자는 발송되지 않습니다.
+     --------------------------------------------------------------------- */
+  var SMS_ENDPOINT = '';
+
+  var $  = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* ---- 사진 슬롯: 이미지가 있으면 표시, 없으면 안내 박스 유지 ---- */
+  $$('.ph img').forEach(function(img){
+    var box = img.parentElement;
+    var ok = function(){
+      box.classList.add('has-img');
+      var sl = box.closest('.slide');
+      if(sl){
+        sl.classList.add('has-photo');
+        var hero = document.querySelector('.hero');
+        if(hero) hero.classList.add('has-photos');
+        document.documentElement.classList.add('photo-hero');
+      }
+    };
+    var fail = function(){ if(img.parentElement) img.parentElement.removeChild(img) };
+    if(img.complete){ (img.naturalWidth ? ok : fail)(); }
+    else { img.addEventListener('load', ok); img.addEventListener('error', fail); }
+  });
+
+  /* ---- 상단 전경 슬라이더 ---- */
+  (function(){
+    var wrapEl = $('.hero-bg');
+    if(!wrapEl) return;
+    var slides = $$('.slide', wrapEl);
+    var dots   = $$('button', $('#slDots'));
+    if(!slides.length) return;
+    var cur = 0, timer = null;
+    var DELAY = 4500;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var go = function(i){
+      cur = (i + slides.length) % slides.length;
+      slides.forEach(function(sl, n){ sl.classList.toggle('on', n === cur) });
+      dots.forEach(function(d, n){ d.setAttribute('aria-current', n === cur ? 'true' : 'false') });
+    };
+    var stop  = function(){ if(timer){ clearInterval(timer); timer = null } };
+    var start = function(){ if(reduce || slides.length < 2) return; stop(); timer = setInterval(function(){ go(cur + 1) }, DELAY) };
+
+    $('#slPrev').addEventListener('click', function(){ go(cur - 1); start() });
+    $('#slNext').addEventListener('click', function(){ go(cur + 1); start() });
+    dots.forEach(function(d, n){ d.addEventListener('click', function(){ go(n); start() }) });
+
+    // 화살표·점 위에 있을 때만 잠깐 멈춤 (첫 화면 전체에서 멈추면 자동 넘김이 안 되는 것처럼 보임)
+    [$('#slPrev'), $('#slNext'), $('#slDots')].forEach(function(el){
+      if(!el) return;
+      el.addEventListener('mouseenter', stop);
+      el.addEventListener('mouseleave', start);
+      el.addEventListener('focusin', stop);
+      el.addEventListener('focusout', start);
+    });
+    document.addEventListener('visibilitychange', function(){ document.hidden ? stop() : start() });
+
+    // 터치 스와이프
+    var x0 = null;
+    wrapEl.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; stop() }, {passive:true});
+    wrapEl.addEventListener('touchend', function(e){
+      if(x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0;
+      if(Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
+      x0 = null; start();
+    }, {passive:true});
+
+    start();
+  })();
+
+  /* ---- 제주 지도 ---- */
+  (function(){
+    var box = $('#mapbox'), tip = $('#mapTip');
+    if(!box || !tip) return;
+    var regions = $$('.jeju .rg', box);
+    var labels  = $$('.jeju .lbl', box);
+    var hideT = null;
+
+    var labelOf = function(name){
+      for(var i=0;i<labels.length;i++){ if(labels[i].getAttribute('data-n') === name) return labels[i] }
+      return null;
+    };
+    var clear = function(){
+      regions.forEach(function(r){ r.classList.remove('on') });
+      labels.forEach(function(l){ l.classList.remove('on') });
+    };
+    var show = function(g){
+      clearTimeout(hideT);
+      clear();
+      var name = g.getAttribute('data-n');
+      var ok   = g.getAttribute('data-ok') === '1';
+      var lb   = labelOf(name);
+      g.classList.add('on');
+      if(lb && ok) lb.classList.add('on');
+
+      var anchor = lb || g;
+      var r = anchor.getBoundingClientRect();
+      var b = box.getBoundingClientRect();
+      tip.innerHTML = '<b>' + name + '</b>' + (ok ? '방문연수 가능합니다' : '방문이 어려운 지역입니다');
+      tip.classList.toggle('cant', !ok);
+      tip.style.left = (r.left - b.left + r.width / 2 + box.scrollLeft) + 'px';
+      tip.style.top  = (r.top  - b.top) + 'px';
+      tip.classList.add('show');
+    };
+    var hide = function(){
+      hideT = setTimeout(function(){ tip.classList.remove('show'); clear(); }, 140);
+    };
+
+    regions.forEach(function(g){
+      g.addEventListener('mouseenter', function(){ show(g) });
+      g.addEventListener('mouseleave', hide);
+      g.addEventListener('focus', function(){ show(g) });
+      g.addEventListener('blur', hide);
+      g.addEventListener('click', function(e){ e.preventDefault(); show(g) });
+      g.addEventListener('keydown', function(e){
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); show(g) }
+      });
+    });
+    document.addEventListener('click', function(e){ if(!box.contains(e.target)) hide() });
+  })();
+
+  /* ---- 전화 연결: 막힌 환경(미리보기 iframe 등)에서 번호 안내 ---- */
+  (function(){
+    var wrap = $('#callWrap');
+    if(!wrap) return;
+    var numEl = $('#callNum'), tryEl = $('#callTry'),
+        copyBtn = $('#callCopy'), copied = $('#callCopied'), closeBtn = $('#callClose');
+    var framed = false;
+    try { framed = window.self !== window.top } catch(e){ framed = true }
+
+    var current = '064-799-7780';
+    var open = function(num, href){
+      current = num;
+      numEl.textContent = num;
+      tryEl.setAttribute('href', href);
+      copied.classList.remove('show');
+      wrap.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      copyBtn.focus();
+    };
+    var close = function(){
+      wrap.classList.remove('open');
+      document.body.style.overflow = '';
+    };
+
+    copyBtn.addEventListener('click', function(){
+      var t = current;
+      var done = function(){ copied.classList.add('show') };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(t).then(done, function(){ fallback(t, done) });
+      } else { fallback(t, done) }
+    });
+    function fallback(t, done){
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.setAttribute('readonly','');
+      ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done() } catch(e){}
+      document.body.removeChild(ta);
+    }
+
+    closeBtn.addEventListener('click', close);
+    wrap.addEventListener('click', function(e){ if(e.target === wrap) close() });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && wrap.classList.contains('open')) close();
+    });
+
+    // 미리보기(iframe) 안에서만 가로채고, 실제 사이트에서는 그대로 전화가 걸립니다.
+    if(!framed) return;
+    document.addEventListener('click', function(e){
+      var a = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+      if(!a) return;
+      e.preventDefault();
+      var raw = a.getAttribute('href').replace('tel:','');
+      var pretty = raw.length === 10
+        ? raw.replace(/(\d{3})(\d{3})(\d{4})/,'$1-$2-$3')
+        : raw.replace(/(\d{3})(\d{4})(\d{4})/,'$1-$2-$3');
+      open(pretty, a.getAttribute('href'));
+    }, true);
+  })();
+
+  /* ---- header scroll state ---- */
+  var hdr = $('#hdr');
+  var onScroll = function(){ hdr.classList.toggle('stuck', window.scrollY > 8) };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* ---- mobile menu ---- */
+  var burger = $('#burger'), mnav = $('#mnav');
+  var setMenu = function(open){
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    mnav.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  burger.addEventListener('click', function(){ setMenu(burger.getAttribute('aria-expanded') !== 'true') });
+  $$('#mnav a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false) }) });
+
+  /* ---- dropdown (keyboard) ---- */
+  $$('.nav-top').forEach(function(btn){
+    var li = btn.parentElement;
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      $$('.nav-top').forEach(function(b){ b.setAttribute('aria-expanded','false') });
+      if(!open){ btn.setAttribute('aria-expanded','true'); var first = $('.drop a', li); if(first) first.focus(); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ $$('.nav-top').forEach(function(b){ b.setAttribute('aria-expanded','false') }); }
+  });
+
+  /* ---- floating consult ---- */
+  var fabWrap = $('#fabWrap'), fab = $('#fab'), fabList = $('#fabList');
+  var setFab = function(open){
+    fabWrap.classList.toggle('open', open);
+    fab.setAttribute('aria-expanded', open ? 'true':'false');
+    fab.setAttribute('aria-label', open ? '상담 채널 닫기' : '상담 채널 열기');
+    fabList.setAttribute('aria-hidden', open ? 'false':'true');
+  };
+  fab.addEventListener('click', function(e){ e.stopPropagation(); setFab(fab.getAttribute('aria-expanded') !== 'true') });
+  document.addEventListener('click', function(e){ if(!fabWrap.contains(e.target)) setFab(false) });
+  $$('.fab-item').forEach(function(a){ a.addEventListener('click', function(){ setFab(false) }) });
+
+  /* ---- tabs ---- */
+  var tabs = $$('[role="tab"]');
+  var selectTab = function(tab){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true':'false');
+      var p = document.getElementById(t.getAttribute('aria-controls'));
+      if(p) p.hidden = !on;
+    });
+  };
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ selectTab(t) });
+    t.addEventListener('keydown', function(e){
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if(!d) return;
+      e.preventDefault();
+      var n = tabs[(i + d + tabs.length) % tabs.length];
+      n.focus(); selectTab(n);
+    });
+  });
+
+  /* ---- accordions ---- */
+  $$('.nt-head, .fq-head').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var open = btn.parentElement.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true':'false');
+    });
+  });
+
+  /* ---- form validation ---- */
+  var telOk = function(v){ return /^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(v.replace(/\s/g,'')) };
+  var mailOk = function(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) };
+
+  var validate = function(form){
+    var ok = true;
+    $$('[data-f]', form).forEach(function(f){
+      var el = $('input, select, textarea', f);
+      if(!el) return;
+      var v = (el.value || '').trim();
+      var bad = false;
+      if(el.hasAttribute('required') && !v) bad = true;
+      if(!bad && v && el.type === 'tel' && !telOk(v)) bad = true;
+      if(!bad && v && el.type === 'email' && !mailOk(v)) bad = true;
+      f.classList.toggle('err', bad);
+      if(bad){ el.setAttribute('aria-invalid','true'); if(ok) el.focus(); ok = false; }
+      else el.removeAttribute('aria-invalid');
+    });
+    var ag = $('[data-agree]', form);
+    if(ag){
+      var cb = $('input', ag);
+      var badA = !cb.checked;
+      ag.classList.toggle('err', badA);
+      if(badA){ if(ok) cb.focus(); ok = false; }
+    }
+    return ok;
+  };
+
+  $$('#quickForm, #fullForm').forEach(function(form){
+    $$('input, select, textarea', form).forEach(function(el){
+      el.addEventListener('input', function(){
+        var f = el.closest('[data-f]'); if(f) f.classList.remove('err');
+        var a = el.closest('[data-agree]'); if(a && el.checked) a.classList.remove('err');
+      });
+      el.addEventListener('change', function(){
+        var a = el.closest('[data-agree]'); if(a && el.checked) a.classList.remove('err');
+      });
+    });
+    var btn    = $('button[type=submit]', form);
+    var errBox = $('[data-err]', form);
+    var label  = btn ? btn.textContent : '';
+
+    var succeed = function(){
+      $('.form-body', form).classList.add('form-hidden');
+      $('[data-ok]', form).classList.add('show');
+      $('[data-ok]', form).scrollIntoView({block:'nearest', behavior:'smooth'});
+    };
+    var failed = function(){
+      if(errBox) errBox.classList.add('show');
+      if(btn){ btn.disabled = false; btn.textContent = label; }
+    };
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(errBox) errBox.classList.remove('show');
+      if(!validate(form)) return;
+
+      var mailOn = ACCESS_KEY && ACCESS_KEY.indexOf('YOUR-') !== 0;
+      var smsOn  = !!SMS_ENDPOINT;
+
+      // 둘 다 설정 전이면 화면 표시만 (전송 안 함)
+      if(!mailOn && !smsOn){ succeed(); return; }
+
+      if(btn){ btn.disabled = true; btn.textContent = '보내는 중...'; }
+
+      var data = new FormData(form);
+
+      // 1) 문자 알림 (구글 앱스스크립트 → 문자 발송)
+      if(smsOn){
+        var sms = new URLSearchParams();
+        data.forEach(function(v, k){ sms.append(k, v) });
+        fetch(SMS_ENDPOINT, {
+          method:'POST', mode:'no-cors',
+          headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},
+          body: sms.toString()
+        }).catch(function(){});
+      }
+
+      // 2) 이메일 기록 (성공/실패 판단용)
+      if(mailOn){
+        data.append('access_key', ACCESS_KEY);
+        data.append('subject', '[홈페이지] 상담 신청이 접수되었습니다');
+        data.append('from_name', '경일운전학원 홈페이지');
+        fetch(FORM_API, {method:'POST', body:data})
+          .then(function(r){ return r.json() })
+          .then(function(j){ j && j.success ? succeed() : failed() })
+          .catch(failed);
+      } else {
+        setTimeout(succeed, 600);
+      }
+    });
+  });
+
+  /* ---- gallery filter ---- */
+  var items = $$('.gitem');
+  $$('.filters button').forEach(function(b){
+    b.addEventListener('click', function(){
+      $$('.filters button').forEach(function(x){ x.setAttribute('aria-pressed','false') });
+      b.setAttribute('aria-pressed','true');
+      var cat = b.dataset.cat;
+      items.forEach(function(it){
+        it.style.display = (cat === 'all' || it.dataset.cat === cat) ? '' : 'none';
+      });
+    });
+  });
+
+  /* ---- lightbox ---- */
+  var lb = $('#lb'), lbStage = $('#lbStage'), lbCap = $('#lbCap'), idx = 0, lastFocus = null;
+  var visible = function(){ return items.filter(function(i){ return i.style.display !== 'none' }) };
+  var show = function(i){
+    var list = visible(); if(!list.length) return;
+    idx = (i + list.length) % list.length;
+    var it = list[idx];
+    var box = $('.ph', it), img = $('img', box);
+    lbStage.innerHTML = '';
+    if(img){
+      var big = document.createElement('img');
+      big.src = img.src; big.alt = img.alt;
+      lbStage.appendChild(big);
+    } else {
+      var e = document.createElement('p');
+      e.className = 'empty';
+      e.textContent = box.getAttribute('data-ph');
+      lbStage.appendChild(e);
+    }
+    lbCap.textContent = it.dataset.cap;
+  };
+  var openLb = function(it){
+    lastFocus = it;
+    show(visible().indexOf(it));
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    $('#lbClose').focus();
+  };
+  var closeLb = function(){
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  };
+  items.forEach(function(it){ it.addEventListener('click', function(){ openLb(it) }) });
+  $('#lbClose').addEventListener('click', closeLb);
+  $('#lbPrev').addEventListener('click', function(){ show(idx - 1) });
+  $('#lbNext').addEventListener('click', function(){ show(idx + 1) });
+  lb.addEventListener('click', function(e){ if(e.target === lb) closeLb() });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLb();
+    if(e.key === 'ArrowLeft') show(idx - 1);
+    if(e.key === 'ArrowRight') show(idx + 1);
+  });
+
+  /* ---- scroll reveal ---- */
+  var reveal = $$('.rv');
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target) } });
+    }, {rootMargin:'0px 0px -12% 0px', threshold:.02});
+    reveal.forEach(function(el){ io.observe(el) });
+  } else {
+    reveal.forEach(function(el){ el.classList.add('in') });
+  }
+})();
+</script>
+</body>
+</html>
